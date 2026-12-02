@@ -31,7 +31,7 @@
   var butonlar = $$(".lang button");
   function dilKoy(l, yumusak) {
     function uygula() {
-      d.setAttribute("data-lang", l); d.lang = l;
+      d.setAttribute("data-lang", l); d.lang = l; updateResume(l);
       document.title = METIN[l].title;
       butonlar.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.set === l)); });
       try { localStorage.setItem("lang", l); } catch (e) {}
@@ -44,6 +44,13 @@
     b.addEventListener("click", function () { if (b.dataset.set !== dil()) dilKoy(b.dataset.set, true); });
   });
   dilKoy(dil(), false);
+
+  /* Match the résumé to the active language on the first visit. */
+
+  function updateResume(language) {
+    document.getElementById("cv-download").href = language === "en" ? "assets/Ali-Berk-Kirak-CV-EN.pdf" : "assets/Ali-Berk-Kirak-CV.pdf";
+  }
+  updateResume(dil());
 
   /* Henüz bağlanmamış düğmeler */
   $$("[data-todo]").forEach(function (a) {

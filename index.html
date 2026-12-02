@@ -31,6 +31,63 @@
 <link rel="preload" href="assets/fonts/CormorantSC-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://aliberk.cv/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://aliberk.cv/#ali-berk-kirak",
+    "name": "Ali Berk Kırak",
+    "sameAs": [
+      "https://github.com/aliberkkirak"
+    ],
+    "description": "Nuh Naci Yazgan Üniversitesi İşletme lisans öğrencisi. Şubat 2025 ile Şubat 2026 arasında Kumtel Gıda’da çalıştı. Stajyer olarak başladığı şirkette kadroya geçti. Bilgisayar, yazıcı ve ambalaj makinelerinin kurulumuna destek verdi. Katalog ve etiket tasarımı, müşteri görüşmeleri, teklif hazırlama ve fuar çalışmalarında görev aldı. Portföyünde imalat verileri üzerinden satış, iade, müşteri ve bütçe sorularını ele alıyor. Staj fırsatlarına açık.",
+    "knowsAbout": [
+      "Excel",
+      "Power Query",
+      "Power BI",
+      "DAX",
+      "SQL Server"
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Satış Performans Paneli",
+      "author": {
+        "@id": "https://aliberk.cv/#ali-berk-kirak"
+      },
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Üç yıllık satış verisini Power Query ile hazırladı. Power BI’da yıldız şema ve DAX kullanarak ciro, kâr ve bölge performansını inceledi. Eşit süreleri karşılaştırmak için iki yılın Ocak–Ekim dönemlerini aldı. Bu dönemde ciro 2025’te 95,8 milyon TL’den 2026’da 108,4 milyon TL’ye yükseldi."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "İade Analizi",
+      "author": {
+        "@id": "https://aliberk.cv/#ali-berk-kirak"
+      },
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Power BI’da iadelerin hangi bölgelerde yoğunlaştığını ve zaman içinde nasıl değiştiğini inceledi. Bölgeleri yıllara göre karşılaştırmak için bir ısı tablosu, aylık değişimi izlemek için bir trend grafiği kullandı."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Müşteri Değer Analizi",
+      "author": {
+        "@id": "https://aliberk.cv/#ali-berk-kirak"
+      },
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. SQL Server’da dört tabloyu birleştirdi. Satışları müşteri bazında gruplandırıp toplam ciroyu hesaplayarak en çok ciro getiren müşterileri belirleyen bir sorgu yazdı."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Bütçe ve Gerçekleşen",
+      "author": {
+        "@id": "https://aliberk.cv/#ali-berk-kirak"
+      },
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Excel’de önceki yılın verilerinden bütçe oluşturan bir model kurdu. Gerçekleşen tutarları bütçeyle ay bazında karşılaştırarak hangi aylarda plandan sapıldığını görünür kıldı."
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <!-- İÇERİK TEMSİLİ: CV bilgileri birlikte yazılınca güncellenecek. -->
@@ -100,7 +157,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 8-4 4 4 4M15.5 8l4 4-4 4M13.5 5.5l-3 13"/></svg>
         <span lang="en">GitHub</span>
       </a>
-      <a class="btn altin-btn genis" href="assets/Ali-Berk-Kirak-CV.pdf" download data-todo="cv">
+      <a class="btn altin-btn genis" href="assets/Ali-Berk-Kirak-CV.pdf" download id="cv-download">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9.5 14.5 12 17l2.5-2.5"/></svg>
         <span data-l="tr">Özgeçmişi PDF olarak indir</span><span data-l="en">Download résumé as PDF</span>
       </a>
@@ -136,7 +193,7 @@
         <div class="p-body">
           <span class="tag">Power BI</span>
           <h3><span data-l="tr">Satış Performans Paneli</span><span data-l="en">Sales Performance Dashboard</span></h3>
-          <p><span data-l="tr">Üç yıllık satış verisinden ciro, kâr ve bölge performansı. Yıllar aynı dönemle karşılaştırılıyor.</span><span data-l="en">Revenue, profit and regional performance from three years of sales, compared on a like-for-like period.</span></p>
+          <p><span data-l="tr">Üç yıllık satış verisinden ciro, kâr ve bölge performansı. Ocak–Ekim cirosu 2025’te 95,8 milyon TL iken 2026’da 108,4 milyon TL’ye çıktı (%13,1 artış).</span><span data-l="en">Revenue, profit and regional performance from three years of sales, with January–October revenue rising 13.1% from TRY 95.8 million in 2025 to TRY 108.4 million in 2026.</span></p>
           <ul class="uses"><li>Power Query</li><li><span data-l="tr">Yıldız şema</span><span data-l="en">Star schema</span></li><li>DAX</li></ul>
         </div>
       </article>
