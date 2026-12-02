@@ -274,7 +274,6 @@ html:not(.js) .bar span, .in .bar span { transform: scaleX(1); }
 @media (min-width: 720px) {
   .wrap { padding-top: 22px; gap: 26px; }
   .card { padding: 32px 36px 36px; }
-  .actions { grid-template-columns: repeat(4, 1fr); }
   .projects { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
