@@ -78,7 +78,10 @@
       yaz(hedef * (1 - Math.pow(1 - p, 3)));
       if (p < 1) requestAnimationFrame(adim);
     }
-    yaz(0); requestAnimationFrame(adim);
+    /* Önce 0 yazmıyoruz: animasyon hiç çalışmazsa (arka plan sekmesi, sayfayı
+       okuyan botlar) HTML'deki gerçek rakam kalsın. Ne olursa olsun sonda hedefe otur. */
+    requestAnimationFrame(adim);
+    setTimeout(function () { yaz(hedef); }, sure + 300);
   }
 
   /* Kartlar ekrana girdikçe belirsin */
