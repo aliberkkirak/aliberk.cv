@@ -133,7 +133,7 @@ h3{font-size:18px;font-weight:650;letter-spacing:-.01em;line-height:1.3;color:#f
   margin:0 -20px;padding:4px 20px 18px;scroll-padding:0 20px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none}
 .projeler::-webkit-scrollbar{display:none}
 .proje{overflow:hidden;display:flex;flex-direction:column;scroll-snap-align:start;transition:border-color .25s,transform .3s var(--yumusak)}
-.shot{all:unset;cursor:zoom-in;position:relative;display:block;aspect-ratio:16/9;background:var(--kart2);border-bottom:1px solid var(--cizgi);overflow:hidden}
+.shot{all:unset;cursor:zoom-in;position:relative;display:block;aspect-ratio:16/9;background:#EEF2F8;border-bottom:1px solid var(--cizgi);overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--yumusak)}
 .zoom{position:absolute;right:10px;bottom:10px;width:36px;height:36px;border-radius:10px;background:rgba(10,16,32,.75);color:#fff;display:grid;place-items:center;border:1px solid var(--cizgi2)}
 .zoom svg{width:17px;height:17px}
@@ -160,7 +160,7 @@ h3{font-size:18px;font-weight:650;letter-spacing:-.01em;line-height:1.3;color:#f
 .seviye strong{font-size:16px;color:#fff}
 .s-ad{font-size:13px;color:var(--yazi3);text-align:right}
 .s-nokta{grid-column:1/-1;display:flex;gap:5px;margin:5px 0 3px}
-.s-nokta i{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.07)}
+.s-nokta i{flex:1;height:6px;border-radius:3px;background:#E6EBF4}
 .s-nokta i:nth-child(1),
 .s-nokta[style*="--v:2"] i:nth-child(-n+2),.s-nokta[style*="--v:3"] i:nth-child(-n+3),.s-nokta[style*="--v:4"] i:nth-child(-n+4){background:linear-gradient(90deg,var(--pm-p),var(--pm-y))}
 .seviye small{grid-column:1/-1;font-size:13.5px;color:var(--yazi3)}
@@ -201,6 +201,16 @@ h3{font-size:18px;font-weight:650;letter-spacing:-.01em;line-height:1.3;color:#f
 /* Ekrana girince belirme (yalnız opacity + transform) */
 .js .r{opacity:0;transform:translate3d(0,18px,0);transition:opacity .7s var(--yumusak),transform .7s var(--yumusak)}
 .js .r.in{opacity:1;transform:none}
+
+/* Beyaz kartlar (2026-12-12, Ali Berk istedi): koyu zemin üstünde beyaz kutu.
+   Renk değişkenleri kartın içinde açık temaya döner; içerik aynı değişkenleri kullandığı için kendiliğinden uyar. */
+.ozet-kart,.is,.y-kutu,.sertifika,.deger,.proje{
+  --yazi:#0E1729;--yazi2:#3E4A63;--yazi3:#6A7590;
+  --cizgi:#E3E8F1;--cizgi2:#D3DBE9;--pm-y:#1C3F94;--pm-s:#EBF0FA;
+  background:#fff;color:var(--yazi);border-color:rgba(255,255,255,.6);
+  box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 24px 50px -24px rgba(0,0,0,.85)}
+.ozet-kart .ozet dt,.deger h3,.proje h3,.is h3,.is-sol strong,.seviye strong,.sertifika strong,.liste li,.dil-liste li{color:var(--yazi)}
+.ozet-kart::before{background:linear-gradient(90deg,var(--pm),var(--pm-p))}
 
 /* Fareli cihazlarda hover */
 @media (hover:hover) and (pointer:fine){
