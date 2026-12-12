@@ -4,16 +4,16 @@
   var azHareket = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var METIN = {
     tr: {
-      title: "Ali Berk Kırak · Veri Analizi",
+      title: "Ali Berk Kırak · İşletme ve Veri",
       kopya: "Bağlantı kopyalandı",
       yakinda: "Bu bağlantı yakında eklenecek",
-      paylas: "Ali Berk Kırak · Veri analizi (Excel, Power BI, SQL)"
+      paylas: "Ali Berk Kırak · İşletme öğrencisi, veriyle karar (Excel, Power BI, SQL)"
     },
     en: {
-      title: "Ali Berk Kırak · Data Analysis",
+      title: "Ali Berk Kırak · Business & Data",
       kopya: "Link copied",
       yakinda: "This link is coming soon",
-      paylas: "Ali Berk Kırak · Data analysis (Excel, Power BI, SQL)"
+      paylas: "Ali Berk Kırak · Business student, data-driven decisions (Excel, Power BI, SQL)"
     }
   };
   var dil = function () { return d.getAttribute("data-lang") === "en" ? "en" : "tr"; };
@@ -48,7 +48,7 @@
   /* Match the résumé to the active language on the first visit. */
 
   function updateResume(language) {
-    document.getElementById("cv-download").href = language === "en" ? "assets/Ali-Berk-Kirak-CV-EN.pdf" : "assets/Ali-Berk-Kirak-CV.pdf";
+    $$(".cv-indir").forEach(function (a) { a.href = language === "en" ? "assets/Ali-Berk-Kirak-CV-EN.pdf" : "assets/Ali-Berk-Kirak-CV.pdf"; });
   }
   updateResume(dil());
 
@@ -89,6 +89,8 @@
   function goster(k) {
     if (k.classList.contains("in")) return;
     k.classList.add("in");
+    /* Gecikme yalnız ilk girişte: sonra hover ve dokunuşlar beklemesin */
+    setTimeout(function () { k.style.transitionDelay = ""; }, 900);
     $$(".say", k).forEach(say);
   }
   if ("IntersectionObserver" in window) {
@@ -98,19 +100,9 @@
     kartlar.forEach(function (k, i) { k.style.transitionDelay = Math.min(i, 2) * 80 + "ms"; io.observe(k); });
   } else { kartlar.forEach(goster); }
 
-  /* Proje kaydırıcısı: noktalar */
-  var car = $("#carousel"), noktalar = $$(".dots i");
-  if (car && noktalar.length) {
-    var kartP = $$(".project", car);
-    car.addEventListener("scroll", function () {
-      var i = Math.round(car.scrollLeft / (kartP[0].offsetWidth + 12));
-      noktalar.forEach(function (n, j) { n.classList.toggle("on", j === i); });
-    }, { passive: true });
-  }
-
   /* Tam ekran görsel */
   var lb = $("#lb"), lbImg = $(".lb-sahne img"), lbAlt = $(".lb-alt"), lbSay = $(".lb-say");
-  var resimler = $$(".shot img"), basliklar = $$(".project h3"), simdiki = 0;
+  var resimler = $$(".shot img"), basliklar = $$(".proje h3"), simdiki = 0;
   function ac(i) {
     simdiki = (i + resimler.length) % resimler.length;
     lbImg.src = resimler[simdiki].src; lbImg.alt = resimler[simdiki].alt;
@@ -147,44 +139,34 @@
     sx = null;
   }, { passive: true });
 
-  /* Kartvizit: dokununca döner, eğilince ışık kayar */
-  var kart = $("#kart"), kutu = $(".kart-kutu");
-  if (kart) {
-    var cevir = function () {
-      var acik = kart.getAttribute("aria-pressed") === "true";
-      kart.setAttribute("aria-pressed", String(!acik));
-      $(".on-yuz").setAttribute("aria-hidden", String(!acik));
-      $(".arka-yuz").setAttribute("aria-hidden", String(acik));
-    };
-    kart.addEventListener("click", function (e) { if (!e.target.closest("a")) cevir(); });
-    var ip = $(".ipucu"); if (ip) ip.addEventListener("click", cevir);
-    kart.addEventListener("keydown", function (e) {
-      if ((e.key === "Enter" || e.key === " ") && !e.target.closest("a")) { e.preventDefault(); cevir(); }
-    });
-    var egil = function (x, y) { // x, y: -1..1
-      kutu.style.setProperty("--ry", (x * 9).toFixed(2) + "deg");
-      kutu.style.setProperty("--rx", (-y * 7).toFixed(2) + "deg");
-      kart.style.setProperty("--isik", (-30 + (x + 1) * 40).toFixed(1) + "%");
-    };
-    if (!azHareket) {
-      kutu.addEventListener("pointermove", function (e) {
-        if (e.pointerType !== "mouse") return;
-        var r = kutu.getBoundingClientRect();
-        egil((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1);
+  /* Üst çubuk: sayfa kayınca alt çizgi */
+  var ust = $("#top");
+  function ustGolge() { ust.classList.toggle("golgeli", window.scrollY > 8); }
+  window.addEventListener("scroll", ustGolge, { passive: true }); ustGolge();
+  /* Telefon menüsü */
+  var menuDugme = $(".menu-ac");
+  function menuKoy(ac) {
+    ust.classList.toggle("acik", ac);
+    menuDugme.setAttribute("aria-expanded", String(ac));
+  }
+  menuDugme.addEventListener("click", function () { menuKoy(!ust.classList.contains("acik")); });
+  $$(".menu a").forEach(function (a) { a.addEventListener("click", function () { menuKoy(false); }); });
+  document.addEventListener("click", function (e) { if (!ust.contains(e.target)) menuKoy(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") menuKoy(false); });
+
+  /* Projeler: telefonda yana kaydırınca noktalar */
+  var kay = $("#projeKay"), noktalar = $$(".kaydir i");
+  if (kay && noktalar.length) {
+    var bekle = false;
+    kay.addEventListener("scroll", function () {
+      if (bekle) return; bekle = true;
+      requestAnimationFrame(function () {
+        bekle = false;
+        var ilk = kay.firstElementChild, adim = ilk.offsetWidth + 14;
+        var i = Math.min(noktalar.length - 1, Math.round(kay.scrollLeft / adim));
+        noktalar.forEach(function (n, j) { n.classList.toggle("on", j === i); });
       });
-      kutu.addEventListener("pointerleave", function () { egil(0, 0); kart.style.removeProperty("--isik"); });
-      /* Telefonda (izin istemeyen tarayıcılarda) cihaz eğildikçe kart da eğilir */
-      if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission !== "function") {
-        var ilk = null;
-        window.addEventListener("deviceorientation", function (e) {
-          if (e.beta == null) return;
-          if (!ilk) ilk = { b: e.beta, g: e.gamma };
-          var x = Math.max(-1, Math.min(1, (e.gamma - ilk.g) / 25));
-          var y = Math.max(-1, Math.min(1, (e.beta - ilk.b) / 25));
-          egil(x, y);
-        }, { passive: true });
-      }
-    }
+    }, { passive: true });
   }
 
   $("#yil").textContent = new Date().getFullYear();
