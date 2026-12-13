@@ -199,6 +199,7 @@ h3{font-size:18px;font-weight:650;letter-spacing:-.01em;line-height:1.3;color:#f
 .beyaz{background:#fff;color:#0E2156}
 .cizgi{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.25)}
 .foot{background:#070C18;color:var(--yazi3);font-size:13.5px;padding:20px 0 calc(20px + env(safe-area-inset-bottom))}
+.foot a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 /* Ekrana girince belirme (yalnız opacity + transform) */
 .js .r{opacity:0;transform:translate3d(0,18px,0);transition:opacity .7s var(--yumusak),transform .7s var(--yumusak)}

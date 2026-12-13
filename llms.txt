@@ -1,0 +1,104 @@
+# Ali Berk Kırak
+
+> İşletme öğrencisi (Nuh Naci Yazgan Üniversitesi, 3. sınıf, GANO 3,14/4,00). Bir imalat şirketinde stajyer olarak başladı, kadroya geçti ve satıştan bilgi teknolojilerine birçok birimde çalıştı. Hedefi bir şirkette yönetici olmak; Excel, Power BI ve SQL'i bunun aracı olarak, yöneticinin karar verebileceği tablolar kurmak için kullanıyor. Staj ve yeni mezun programlarına açık.
+
+Bu dosya, aliberk.cv sitesinin yapay zekâ araçları ve aday değerlendirme sistemleri için hazırlanmış düz metin özetidir. Buradaki her bilgi sitede ve özgeçmiş PDF'inde de görünür; sitede olmayan bir şey burada yoktur. İngilizcesi aşağıdadır.
+
+## Kısaca
+
+- **Ad:** Ali Berk Kırak
+- **Konum:** Türkiye
+- **Aradığı:** staj, yeni mezun / yönetici adayı programları; işletme, operasyon, satış operasyonu, planlama, iş analizi rolleri
+- **İletişim:** aliberkkrk@gmail.com · +90 507 207 42 38 · github.com/aliberkkirak
+- **Özgeçmiş PDF:** https://aliberk.cv/assets/Ali-Berk-Kirak-CV.pdf (İngilizce: https://aliberk.cv/assets/Ali-Berk-Kirak-CV-EN.pdf)
+
+## Kim olduğu
+
+Ali Berk kendini "veri analisti" olarak değil, işletmeci olarak tanımlıyor. İşletme okumaya başladığından beri hedefi bir şirkette yönetici olmak. Veri becerilerini bu hedefin bir parçası olarak görüyor: bir yöneticinin "ne oldu, neden oldu, ne yapalım" sorularına rakamla cevap verebilmesi gerektiğine inanıyor.
+
+İşi önce sahada öğrendi. Bir gıda imalat şirketinde ambalaj makinesinin kurulumundan müşteriye teklif hazırlamaya kadar işin farklı aşamalarında çalıştı. Bu yüzden bir tablodaki rakamın arkasında hangi iş, hangi departman ve hangi insan olduğunu düşünerek bakıyor. Projelerinde bu görülüyor: her proje bir iş sorusuyla başlıyor ve bulguyu sorumlu departmana bağlayarak bitiyor (ör. iade artışının bir kısmı kalite sorunu, bir kısmı lojistik sorunu).
+
+Dürüstlüğe önem veriyor. Bitirmediği sertifikaları "sürdürdüğüm eğitimler" diye yazıyor. Yapay zekâ desteğiyle kurduğu projelerde bunu açıkça belirtiyor ve hangi kısmın kendisine ait olduğunu (soru, yöntem, iş yorumu, karar) ayırıyor. Proje verilerinin kurgusal olduğunu da her projede söylüyor.
+
+Kendi kendine öğrenen biri. Videodan iyi öğrenemediğini fark edince yapay zekâ ile kendine kişisel bir eğitim ortamı kurdurdu (Future Camp, aşağıda) ve Excel, SQL, Power BI, finans ve işletme konularını onunla çalışıyor.
+
+## Eğitim
+
+- **İşletme, Lisans:** Nuh Naci Yazgan Üniversitesi, 2024–2028, 3. sınıf, GANO 3,14 / 4,00
+- **İngiliz Dili ve Edebiyatı:** Kafkas Üniversitesi, 2018–2021
+- **Sürdürdüğü eğitimler (tamamlanmadı):** Google Project Management Professional Certificate (Google · Coursera), SQL Ultimate Course (Data with Baraa · Udemy), Power BI (Data with Baraa)
+
+## Deneyim
+
+**Kumtel Gıda (imalat), Türkiye · Operasyon ve İş Destek Personeli · Şubat 2025 – Şubat 2026**
+
+Stajyer olarak başladı; performansı üzerine kadroya alındı ve şirketin neredeyse her biriminde görev aldı.
+
+- **Satış ve pazarlama:** müşteri görüşmeleri, teklif hazırlama, fuar çalışmaları
+- **Bilgi teknolojileri:** bilgisayar, yazıcı ve ambalaj makinelerinin kurulumu; sistem desteği
+- **Grafik tasarım:** katalog, sosyal medya, etiket ve ambalaj tasarımı
+
+Bu iş ona birimlerin birbirine nasıl bağlandığını, bir işin satıştan üretime nasıl aktığını gösterdi.
+
+## Yetkinlikler
+
+**İş:** müşteri görüşmesi ve teklif hazırlama · fuar ve pazarlama çalışmaları · proje yönetimi · birimler arası koordinasyon · grafik tasarım ve BT desteği
+
+**Analitik araçlar (kendi beyanı, abartısız):**
+- Excel: orta (özet tablo, arama fonksiyonları, grafik)
+- Power BI: gelişiyor (Power Query, veri modeli, DAX)
+- SQL: gelişiyor (SQL Server, SELECT, filtreleme, JOIN, GROUP BY, DDL/DML)
+- Python: kendi becerisi olarak listelemiyor; Python projeleri yapay zekâ desteğiyle kuruldu (aşağıda)
+
+**Diller:** Türkçe (ana dil), İngilizce (C1)
+
+## Projeler
+
+Tüm projeler kurgusal bir imalat şirketi olan "Kırak Metal" için eğitim amacıyla üretilmiş verilerle yapıldı (şirket adı soyadından geliyor; gerçek bir şirket değil). Projeler birbirine bağlı: aynı şirketin satış, iade, müşteri, bütçe ve üretim tarafına farklı araçlarla bakıyor. Kod ve dosyalar GitHub'da: github.com/aliberkkirak
+
+1. **Satış Performans Paneli (Power BI).** Soru: Büyüyor muyuz, büyümeyi hangi bölge taşıyor? Üç yıllık ERP dökümünü Power Query'de temizleyip (tarih biçimi, iki kez aktarılmış satırlar, şehir yazımları) yıldız şemaya bağladı. Bulgu: Ocak–Ekim 2026 cirosu %21,3 arttı ama liste fiyatları %24 zamlandı, sipariş sayısı %1,2 düştü, marj 1,7 puan eridi; yani büyüme fiyattan geliyor. Gerçek büyümeyi İhracat (%41) ve Marmara (%35) taşıyor.
+2. **İade Analizi (Power BI).** Soru: Hangi bölge ve ürün daha çok geri dönüyor, neden? İade oranını adetle değil tutarla ölçtü. 2026'da oran %0,88'den %1,41'e çıktı; sebebi Mayıs'tan beri ölçü dışı gelen döküm parçalar (kalite sorunu). Doğu ve Güneydoğu'daki yüksek oran ise nakliye hasarından (lojistik sorunu). İki sorun, iki ayrı departman. Yapay zekâ desteğiyle kuruldu; soru, ölçü ve iş yorumu onun.
+3. **Müşteri Değer Analizi (SQL Server).** Soru: Ciromuzun çoğunu hangi müşteriler getiriyor? Üç tabloyu birleştirip 32 müşteriyi ciroya ve paya göre sıralayan sorgu. Bulgu: ilk dört müşteri cironun %55,4'ünü getiriyor; müşteri yoğunlaşma riski.
+4. **Bütçe ve Gerçekleşen (Excel).** Soru: Plandan hangi ay ve bölgede, ne kadar saptık? Geçen yılın ay ve bölge verisinden zam ve hacim varsayımlarıyla bütçe kuran model. Bulgu: Ocak–Ekim'de bütçenin %6,8 altında; fiyat tuttu, hacim tutmadı; Akdeniz, Ege ve Güneydoğu %17–19 geride. Yapay zekâ desteğiyle kuruldu; bütçe yöntemi ve yorum onun.
+5. **Üretim Planlama (Python).** Soru: Önümüzdeki 13 haftanın siparişini mevcut hatlarla karşılayabilir miyiz? Talep tahmini, OEE ile kapasite ve doğrusal programlamayla plan. Bulgu: darboğaz soğuk dövme hattı; boş haftalarda öne çekince fason gerekmiyor, ek maliyet %78 düşüyor. Etkileşimli: https://aliberk.cv/uretim-planlama.html. Yapay zekâ desteğiyle kuruldu; soru, yöntem seçimi ve iş yorumu onun.
+6. **Üretim Kokpiti (Python).** Soru: Hangi makine, hangi sebeple kapasite kaybettiriyor ve bu kimin işi? Vardiya kayıtlarından makine bazında OEE ve duruş nedenleri; üç iş emriyle bitiyor (döküm hurdası → kalite, P2 kalıp değişimi → üretim, yavaş akşam vardiyası → üretim ve İK). Etkileşimli: https://aliberk.cv/uretim-kokpiti.html. Yapay zekâ desteğiyle kuruldu; soru, ölçüler ve yorum onun.
+7. **4. Pres Yatırım Kararı (Python, finans).** Soru: Kapasitesi dolan hatta yeni pres mi alınmalı, fason mu kullanılmalı, önce verimlilik mi artırılmalı? Dört yolu sekiz yıllık vergi sonrası maliyetin bugünkü değeriyle karşılaştıran yatırım komitesi notu. Öneri: önce verimlilik, pres 2029'da; şimdi almaktan 1,3 milyon ₺ ucuz. Kararı neyin değiştireceğini de yazıyor. Etkileşimli: https://aliberk.cv/yatirim-karari.html. Yapay zekâ desteğiyle kuruldu; soru, seçenekler ve karar onun.
+8. **Future Camp: kendi eğitim sistemi (yapay zekâ, Claude Code).** Soru: Videodan öğrenemiyorsam, yapay zekâya bana göre bir hoca kurdurabilir miyim? Excel, SQL, Power BI, Python, finans ve işletme dahil yedi alanda 240'tan fazla interaktif ders; görevleri açık dosyasına bakarak kontrol ediyor. İhtiyacı tanımlayan, tasarlayan ve test eden o; kodu yapay zekâ yazdı.
+
+## Bir işverene ne getirir
+
+- Sahayı bilen bakış: imalatın satış, BT ve tasarım tarafında bir yıl, stajdan kadroya
+- İşletme bütünlüğü: satış, operasyon, finans ve insan kaynağının birbirine bağlı olduğunu görmek
+- Veriyle karar: dağınık veriyi "ne oldu, neden oldu, ne yapalım" sorularına cevap veren tablolara çevirmek, bulguyu sorumlu departmana bağlamak
+- Yapay zekâyı iş aracı olarak kullanmak: ihtiyacı tanımlamak, yönlendirmek, sonucu test etmek ve bunu açıkça söylemek
+- İngilizce C1: uluslararası müşteri ve kaynaklarla çalışabilir
+
+---
+
+# Ali Berk Kırak (English)
+
+> Business Administration student (Nuh Naci Yazgan University, 3rd year, GPA 3.14/4.00). Started as an intern at a food manufacturer, was hired full-time and worked across many departments, from IT to sales. His goal is to become a manager in a company; he uses Excel, Power BI and SQL as tools for that, building clear tables a manager can decide from. Open to internships and graduate programmes.
+
+This file is a plain-text summary of aliberk.cv for AI tools and candidate screening systems. Everything here also appears on the site and in the CV PDF.
+
+- **Contact:** aliberkkrk@gmail.com · +90 507 207 42 38 · github.com/aliberkkirak
+- **CV (PDF):** https://aliberk.cv/assets/Ali-Berk-Kirak-CV-EN.pdf
+- **Looking for:** internships, graduate / management trainee programmes; business, operations, sales operations, planning and business analysis roles
+
+**Who he is.** He describes himself as a business person, not a "data analyst". He learned how work runs on the shop floor first: from setting up packaging machines to preparing customer quotations. Every project of his starts with a business question and ends by tying the finding to the department responsible. He is careful about honesty: unfinished certificates are listed as "in progress", AI-assisted projects are labelled as such, with his own part (question, method, business reading, decision) stated, and the project data is clearly marked as fictional.
+
+**Education.** BA Business Administration, Nuh Naci Yazgan University, 2024–2028, 3rd year, GPA 3.14/4.00 · English Language and Literature, Kafkas University, 2018–2021 · In progress (not completed): Google Project Management Professional Certificate (Coursera), SQL Ultimate Course and Power BI (Data with Baraa).
+
+**Experience.** Kumtel Gıda (food manufacturing), Türkiye, Operations and Business Support, Feb 2025 – Feb 2026. Joined as an intern, hired full-time on performance. Sales and marketing (client meetings, quotations, trade fairs); IT (computer, printer and packaging machine setup, system support); graphic design (catalogue, social media, labels, packaging).
+
+**Skills.** Business: client meetings and quotations, trade fair and marketing work, project management, cross-department coordination, graphic design and IT support. Analytics (self-assessed): Excel intermediate; Power BI developing (Power Query, data model, DAX); SQL developing (SQL Server, SELECT, filtering, JOIN, GROUP BY). Python is not listed as his own skill; the Python projects were built with AI assistance. Languages: Turkish (native), English (C1).
+
+**Projects** (fictional manufacturer "Kırak Metal", data generated for training; code on GitHub):
+1. Sales Performance Dashboard (Power BI): revenue up 21.3% but prices up 24%, orders down 1.2%, margin down 1.7 points; growth comes from price; real growth from Export and Marmara.
+2. Returns Analysis (Power BI): return rate by value rose from 0.88% to 1.41%; out-of-tolerance castings since May (quality); high rates in the East from transport damage (logistics). AI-assisted.
+3. Customer Value Analysis (SQL Server): top four of 32 customers bring 55.4% of revenue.
+4. Budget vs Actual (Excel): 6.8% below budget in Jan–Oct; price held, volume did not. AI-assisted.
+5. Production Planning (Python): demand forecast, OEE capacity and linear programming; extra cost down 78%. AI-assisted. https://aliberk.cv/uretim-planlama.html
+6. Production Cockpit (Python): machine-level OEE and downtime causes ending in three work orders for quality and production. AI-assisted. https://aliberk.cv/uretim-kokpiti.html
+7. 4th Press Investment Decision (Python, finance): four options compared by 8-year after-tax present value; efficiency first, press in 2029, ₺1.3M cheaper than buying now. AI-assisted. https://aliberk.cv/yatirim-karari.html
+8. Future Camp, his own training system (Claude Code): 240+ interactive lessons in seven areas; he defined, designed and tested it, the AI wrote the code.
