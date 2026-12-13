@@ -30,13 +30,16 @@ TR = dict(
         ("Satış Performans Paneli", "Power BI · Power Query · DAX", "Büyüyor muyuz, büyümeyi hangi bölge taşıyor?",
          "Üç yıllık ERP dökümünü temizleyip yıldız şemaya bağladım. Ocak–Ekim 2026 cirosu %21,3 arttı; ama fiyatlar %24 zamlandı, "
          "sipariş sayısı %1,2 düştü, marj 1,7 puan eridi: büyüme fiyattan geliyor. Gerçek büyümeyi İhracat ve Marmara taşıyor."),
+        ("İade Analizi", "Power BI · DAX", "Hangi bölge ve ürün daha çok geri dönüyor, neden?",
+         "İade oranı (tutar / ciro) 2026'da %0,88'den %1,41'e çıktı: Mayıs'tan beri ölçü dışı döküm parçalar (kalite). Doğu ve "
+         "Güneydoğu'daki yüksek oran nakliye hasarından (lojistik). Panel yapay zekâ desteğiyle kuruldu; iş yorumu benim."),
         ("Müşteri Değer Analizi", "SQL Server", "Ciromuzun çoğunu hangi müşteriler getiriyor?",
          "Üç tabloyu birleştirip 32 müşteriyi ciroya ve paya göre sıralayan sorgu. İlk dört müşteri cironun %55,4'ünü getiriyor."),
         ("Future Camp: Kendi Eğitim Sistemim", "Yapay zekâ · Claude Code", "Videodan öğrenemiyorsam, yapay zekâya bana göre bir hoca kurdurabilir miyim?",
          "Yedi alanda 240'tan fazla interaktif ders; görevleri açık dosyama bakarak kontrol ediyor. İhtiyacı tanımlayan, tasarlayan "
          "ve test eden bendim; kodu yapay zekâ yazdı."),
     ],
-    devam="Devam ediyor: İade Analizi (Power BI), Bütçe ve Gerçekleşen (Excel).",
+    devam="Devam ediyor: Bütçe ve Gerçekleşen (Excel).",
     egitim=[("2024 – 2028", "İşletme, Lisans", "Nuh Naci Yazgan Üniversitesi · 3. sınıf · GANO 3,14 / 4,00"),
             ("2018 – 2021", "İngiliz Dili ve Edebiyatı", "Kafkas Üniversitesi")],
     surdur=["Google Project Management Professional Certificate · Coursera", "SQL Ultimate Course · Data with Baraa, Udemy", "Power BI · Data with Baraa"],
@@ -65,13 +68,16 @@ EN = dict(
         ("Sales Performance Dashboard", "Power BI · Power Query · DAX", "Are we growing, and which region drives it?",
          "Cleaned three years of ERP exports and built a star schema. January–October 2026 revenue rose 21.3%, but prices went up 24%, "
          "orders fell 1.2% and margin lost 1.7 points: the growth comes from price. Real growth is carried by Exports and Marmara."),
+        ("Returns Analysis", "Power BI · DAX", "Which regions and products come back most, and why?",
+         "Return rate (value / revenue) rose from 0.88% to 1.41% in 2026: out-of-tolerance cast parts since May (quality). The high rate in "
+         "the East and South-East comes from transport damage (logistics). Built with AI assistance; the business reading is mine."),
         ("Customer Value Analysis", "SQL Server", "Which customers bring in most of our revenue?",
          "A query joining three tables that ranks 32 customers by revenue and share. The top four bring in 55.4% of revenue."),
         ("Future Camp: My Own Training System", "AI · Claude Code", "If videos don't work for me, can I get AI to build me a tutor of my own?",
          "Over 240 interactive lessons across seven areas; it checks tasks against the file I have open. I defined the need, "
          "designed and tested it; the AI wrote the code."),
     ],
-    devam="In progress: Returns Analysis (Power BI), Budget vs Actual (Excel).",
+    devam="In progress: Budget vs Actual (Excel).",
     egitim=[("2024 – 2028", "BA, Business Administration", "Nuh Naci Yazgan University · 3rd year · GPA 3.14 / 4.00"),
             ("2018 – 2021", "English Language and Literature", "Kafkas University")],
     surdur=["Google Project Management Professional Certificate · Coursera", "SQL Ultimate Course · Data with Baraa, Udemy", "Power BI · Data with Baraa"],
@@ -86,20 +92,20 @@ EN = dict(
 CSS = """
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,sans-serif;color:#1d2433;font-size:9.4pt;line-height:1.4;width:210mm;padding:13mm 16mm 10mm}
+body{font-family:Inter,sans-serif;color:#1d2433;font-size:9pt;line-height:1.36;width:210mm;padding:11mm 15mm 8mm}
 h1{font-family:'EB Garamond',serif;font-weight:600;font-size:27pt;color:#1C3F94;line-height:1}
 .unvan{margin-top:5px;font-size:10pt;font-weight:600;color:#1C3F94;letter-spacing:.02em}
 .ilet{margin-top:6px;color:#4a5468;font-size:9pt}
 .ilet b{color:#1d2433;font-weight:600}
 .ozet{margin-top:10px;padding-top:10px;border-top:2px solid #1C3F94}
-h2{font-family:'EB Garamond',serif;font-weight:600;font-size:14pt;color:#1C3F94;margin:11px 0 4px;padding-bottom:2px;border-bottom:1px solid #d5dbe8}
+h2{font-family:'EB Garamond',serif;font-weight:600;font-size:14pt;color:#1C3F94;margin:9px 0 3px;padding-bottom:2px;border-bottom:1px solid #d5dbe8}
 .satir{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .ad{font-weight:650}
 .tarih{color:#5a6478;font-size:8.8pt;white-space:nowrap}
 .yer{color:#4a5468}
 ul{margin:4px 0 0 14px}
 li{margin:1.5px 0}
-.proje{margin-top:6px}
+.proje{margin-top:4px}
 .proje .soru{font-family:'EB Garamond',serif;font-style:italic;font-size:10.5pt;color:#1C3F94}
 .not{color:#5a6478;font-size:8.6pt;margin-bottom:2px}
 .devam{margin-top:6px;color:#4a5468;font-size:8.8pt}

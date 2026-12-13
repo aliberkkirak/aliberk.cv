@@ -72,7 +72,7 @@
       "@type": "CreativeWork",
       "name": "İade Analizi",
       "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
-      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Power BI’da iadelerin hangi bölgelerde yoğunlaştığını ve zaman içinde nasıl değiştiğini inceledi. Bölgeleri yıllara göre karşılaştırmak için bir ısı tablosu, aylık değişimi izlemek için bir trend grafiği kullandı."
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Power BI’da iade oranını tutar üzerinden ölçtü; 2026’daki artışın Mayıs’tan beri ölçü dışı gelen döküm parçalardan (kalite), Doğu ve Güneydoğu’daki yüksek oranın nakliye hasarından (lojistik) kaynaklandığını gösterdi. Panel yapay zekâ desteğiyle kuruldu."
     },
     {
       "@type": "CreativeWork",
@@ -230,15 +230,16 @@
         </article>
         <article class="proje">
           <button class="shot" type="button" data-i="1" aria-label="Büyüt">
-            <img src="assets/proje/pbi-iade.png" alt="Power BI iade analizi paneli" width="1920" height="1080" loading="lazy">
+            <img src="assets/proje/pbi-iade-gercek.png" alt="Power BI Desktop'ta iade analizi paneli" width="1917" height="1016" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
           <div class="p-govde">
             <span class="etiket">Power BI</span>
             <h3><span data-l="tr">İade Analizi</span><span data-l="en">Returns Analysis</span></h3>
             <p class="soru"><span data-l="tr">Hangi bölge ve ürün daha çok geri dönüyor?</span><span data-l="en">Which regions and products come back most?</span></p>
-            <p><span data-l="tr">Bölge × yıl ısı tablosu ve aylık iade trendiyle sorunun nerede yoğunlaştığını gösteren panel.</span><span data-l="en">A region × year heat table and a monthly returns trend that show where the problem concentrates.</span></p>
-            <ul class="araclar"><li>DAX</li><li><span data-l="tr">Koşullu biçim</span><span data-l="en">Conditional formatting</span></li><li>KPI</li></ul>
+            <p><span data-l="tr">İade oranını adetle değil tutarla ölçtüm (iade tutarı / ciro). 2026'da oran %0,88'den %1,41'e çıktı; artışın kaynağı Mayıs'tan beri "ölçü dışı" gelen döküm parçalar: bir kalite sorunu. Güneydoğu ve Doğu Anadolu ise her yıl önde, ama sebep nakliye hasarı: lojistik sorunu. İki sorun, iki ayrı departman. Panel yapay zekâ desteğiyle kuruldu; soruyu, ölçüyü ve iş yorumunu ben belirledim.</span><span data-l="en">I measured returns by value, not units (returned value / revenue). In 2026 the rate rose from 0.88% to 1.41%, driven by cast parts returned as "out of tolerance" since May: a quality problem. South-East and East Anatolia lead every year, but the cause is transport damage: a logistics problem. Two problems, two different departments. The dashboard was built with AI assistance; I set the question, the metric and the business reading.</span></p>
+            <ul class="araclar"><li>Power Query</li><li>DAX</li><li><span data-l="tr">Koşullu biçim</span><span data-l="en">Conditional formatting</span></li></ul>
+            <a class="kod" href="https://github.com/aliberkkirak/kirak-iade-analizi" target="_blank" rel="noopener"><span data-l="tr">Dosyalar ve adımlar · GitHub</span><span data-l="en">Files and steps · GitHub</span> →</a>
           </div>
         </article>
         <article class="proje">
