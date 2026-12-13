@@ -38,9 +38,9 @@ TR = dict(
          "fiyat tuttu, hacim tutmadı; açık Akdeniz, Ege ve Güneydoğu'dan. Yapay zekâ desteğiyle kuruldu; yöntem ve yorum benim."),
         ("Müşteri Değer Analizi", "SQL Server", "Ciromuzun çoğunu hangi müşteriler getiriyor?",
          "Üç tabloyu birleştirip 32 müşteriyi ciroya ve paya göre sıralayan sorgu. İlk dört müşteri cironun %55,4'ünü getiriyor."),
-        ("Üretim Planlama", "Python · makine öğrenmesi · optimizasyon", "13 haftanın siparişini mevcut hatlarla karşılayabilir miyiz?",
-         "Talep tahmini, OEE ile kapasite, doğrusal programlamayla plan: darboğaz soğuk dövme hattı, boş haftalarda öne çekince "
-         "fason gerekmiyor, ek maliyet %78 düşüyor. Yapay zekâ desteğiyle; yöntem ve yorum benim."),
+        ("Üretim: Planlama, Kokpit, 4. Pres Kararı", "Python · tahmin · OEE · bugünkü değer", "Siparişi karşılayabilir miyiz, kapasiteyi ne kaybettiriyor, yeni pres alınmalı mı?",
+         "Üç bağlı proje: 13 haftalık talep tahmini ve doğrusal programlı plan (ek maliyet −%78); makine bazında OEE ve duruş nedenleri "
+         "(döküm hurdası, P2 kalıp değişimi); 8 yıllık yatırım notu: önce verimlilik, pres 2029'da. Yapay zekâ desteğiyle; sorular ve kararlar benim."),
         ("Future Camp: Kendi Eğitim Sistemim", "Yapay zekâ · Claude Code", "Videodan öğrenemiyorsam, yapay zekâya bana göre bir hoca kurdurabilir miyim?",
          "Yedi alanda 240'tan fazla interaktif ders; görevleri açık dosyama bakarak kontrol ediyor. İhtiyacı tanımlayan, tasarlayan "
          "ve test eden bendim; kodu yapay zekâ yazdı."),
@@ -82,9 +82,9 @@ EN = dict(
          "6.8% below budget: price held, volume did not. Built with AI assistance; the method and reading are mine."),
         ("Customer Value Analysis", "SQL Server", "Which customers bring in most of our revenue?",
          "A query joining three tables that ranks 32 customers by revenue and share. The top four bring in 55.4% of revenue."),
-        ("Production Planning", "Python · machine learning · optimisation", "Can our lines meet the next 13 weeks of orders?",
-         "Demand forecast, capacity from OEE, linear-programming plan: cold forging is the bottleneck, building ahead in quiet weeks "
-         "removes subcontracting, extra cost falls 78%. Built with AI assistance; method and reading are mine."),
+        ("Production: Planning, Cockpit, Press Decision", "Python · forecasting · OEE · NPV", "Can we meet orders, what costs us capacity, should we buy a press?",
+         "Three linked projects: a 13-week demand forecast and linear-programming plan (extra cost −78%); machine-level OEE and downtime "
+         "causes; an 8-year investment memo: efficiency first, press in 2029. Built with AI; questions and decisions are mine."),
         ("Future Camp: My Own Training System", "AI · Claude Code", "If videos don't work for me, can I get AI to build me a tutor of my own?",
          "Over 240 interactive lessons across seven areas; it checks tasks against the file I have open. I defined the need, "
          "designed and tested it; the AI wrote the code."),

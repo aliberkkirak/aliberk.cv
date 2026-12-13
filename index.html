@@ -91,6 +91,18 @@
       "name": "Üretim Planlama",
       "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
       "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Python’da üç yıllık sipariş geçmişinden makine öğrenmesiyle 13 haftalık talep tahmini, OEE ile hat kapasitesi ve doğrusal programlamayla üretim planı. Darboğazın soğuk dövme hattı olduğunu ve döküm bakım haftasına stokla hazırlanılması gerektiğini gösterdi; plan, talebi haftası haftasına karşılamaya göre 13 haftalık ek maliyeti %78 düşürüyor. Yapay zekâ desteğiyle kuruldu."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Üretim Kokpiti",
+      "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Python’da vardiya kayıtlarından dört hat ve yedi makine için OEE, kayıp dağılımı ve duruş nedenleri; dökümde Mayıs’ta başlayan kalıp kaynaklı hurdayı, P2 presindeki uzun kalıp değişimini ve lazerdeki yavaş akşam vardiyasını buldu. Yapay zekâ desteğiyle kuruldu."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "4. Pres Yatırım Kararı",
+      "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Kapasitesi dolan soğuk dövme hattı için fason, yeni pres ve önce verimlilik yollarını 8 yıllık vergi sonrası bugünkü değerle karşılaştıran yatırım notu; önce verimlilik, pres 2029’da önerisi, şimdi almaktan 1,3 milyon TL ucuz. Yapay zekâ desteğiyle kuruldu."
     }
   ]
 }
@@ -152,7 +164,7 @@
           <div><dt><span class="say" data-hedef="1">1</span><small> <span data-l="tr">yıl</span><span data-l="en">yr</span></small></dt><dd><span data-l="tr">imalatta iş deneyimi, stajdan kadroya</span><span data-l="en">in manufacturing, from intern to full-time</span></dd></div>
           <div><dt><span data-l="tr">3,14</span><span data-l="en">3.14</span></dt><dd><span data-l="tr">GANO · İşletme 3. sınıf</span><span data-l="en">GPA · Business, 3rd year</span></dd></div>
           <div><dt>C1</dt><dd><span data-l="tr">İngilizce</span><span data-l="en">English</span></dd></div>
-          <div><dt><span class="say" data-hedef="5">5</span></dt><dd><span data-l="tr">veri projesi: satış, iade, müşteri, bütçe, üretim planı</span><span data-l="en">data projects: sales, returns, customers, budget, production plan</span></dd></div>
+          <div><dt><span class="say" data-hedef="7">7</span></dt><dd><span data-l="tr">veri projesi: satış, iade, müşteri, bütçe, üretim planı, OEE, yatırım kararı</span><span data-l="en">data projects: sales, returns, customers, budget, production plan, OEE, investment decision</span></dd></div>
         </dl>
       </aside>
     </div>
@@ -295,6 +307,40 @@
         </article>
         <article class="proje genis">
           <button class="shot" type="button" data-i="5" aria-label="Büyüt">
+            <img src="assets/proje/kokpit.png" alt="Üretim kokpiti: dört hat ve yedi makinenin OEE değerleri, OEE denklemi ve planlanan sürenin nereye gittiğini gösteren zaman hesabı" width="1816" height="905" loading="lazy">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </button>
+          <div class="p-govde">
+            <span class="etiket">Python</span>
+            <h3><span data-l="tr">Üretim Kokpiti</span><span data-l="en">Production Cockpit</span></h3>
+            <p class="soru"><span data-l="tr">Hangi makine, hangi sebeple kapasite kaybettiriyor ve bu kimin işi?</span><span data-l="en">Which machine is losing capacity, why, and whose job is it?</span></p>
+            <p><span data-l="tr">Vardiya bazında üretim ve duruş kayıtlarından dört hat ve yedi makine için OEE: kullanılabilirlik, performans, kalite ve planlanan sürenin nereye gittiği. Üç iş emri çıktı: dökümde iki ürünün hurdası Mayıs'ta %1,8'den %8,7'ye fırlamış, İade Analizi'ndeki "ölçü dışı" iadelerle aynı ay. P2 presinde kalıp değişimi diğerlerinin iki katı sürüyor. Lazerde akşam vardiyası %14 daha yavaş. Yapay zekâ desteğiyle kuruldu; soruyu, ölçüleri ve yorumu ben belirledim.</span><span data-l="en">OEE for four lines and seven machines from shift-level production and downtime records: availability, performance, quality and where the scheduled time went. Three work orders came out: scrap on two castings jumped from 1.8% to 8.7% in May, the same month as the "out of tolerance" returns in the Returns Analysis; die changes on press P2 take twice as long as on the others; the evening laser shift runs 14% slower. Built with AI assistance; I set the question, the metrics and the reading.</span></p>
+            <ul class="araclar"><li>OEE</li><li><span data-l="tr">Kayıp analizi</span><span data-l="en">Loss analysis</span></li><li><span data-l="tr">Kök neden</span><span data-l="en">Root cause</span></li></ul>
+            <div class="p-baglanti">
+              <a class="btn birincil dene" href="uretim-kokpiti.html"><span data-l="tr">Kokpiti aç</span><span data-l="en">Open the cockpit</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="kod" href="https://github.com/aliberkkirak/kirak-uretim-kokpiti" target="_blank" rel="noopener"><span data-l="tr">Kod ve veri · GitHub</span><span data-l="en">Code and data · GitHub</span> →</a>
+            </div>
+          </div>
+        </article>
+        <article class="proje genis">
+          <button class="shot" type="button" data-i="6" aria-label="Büyüt">
+            <img src="assets/proje/yatirim.png" alt="Yatırım komitesi notu: öneri ve dört yolun 8 yıllık bugünkü değerle maliyet karşılaştırması" width="1075" height="1165" loading="lazy">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </button>
+          <div class="p-govde">
+            <span class="etiket"><span data-l="tr">Python · Finans</span><span data-l="en">Python · Finance</span></span>
+            <h3><span data-l="tr">4. Pres Yatırım Kararı</span><span data-l="en">4th Press Investment Decision</span></h3>
+            <p class="soru"><span data-l="tr">Kapasitesi dolan hatta yeni pres mi alınmalı, fason mu kullanılmalı, önce verimlilik mi artırılmalı?</span><span data-l="en">For a line at full capacity: buy a new press, subcontract, or raise efficiency first?</span></p>
+            <p><span data-l="tr">Soğuk dövme hattı 2026'yı kapasitesinin %98'iyle kapatıyor. Dört yolu sekiz yıllık vergi sonrası maliyetin bugünkü değeriyle karşılaştıran bir yatırım komitesi notu: talep verisi, planlama modelinden fason maliyeti, Finans kursundaki sermaye maliyeti. Öneri: önce verimlilik (kokpitteki P2 bulgusu), pres 2029'da. Bu yol şimdi almaktan 1,3 milyon ₺ ucuz. Büyüme, fiyat ve sermaye maliyeti değiştikçe not yeniden hesaplanıyor. Yapay zekâ desteğiyle kuruldu; soruyu, seçenekleri ve kararı ben belirledim.</span><span data-l="en">The cold forging line closes 2026 at 98% of capacity. An investment committee memo that compares four paths by the present value of eight years of after-tax cost, using demand data, subcontracting cost from the planning model and the cost of capital from the Finance course. Recommendation: efficiency first (the P2 finding from the cockpit), the press in 2029, which is ₺1.3M cheaper than buying now. The memo recalculates as growth, price and cost of capital change. Built with AI assistance; I set the question, the options and the decision.</span></p>
+            <ul class="araclar"><li><span data-l="tr">Net bugünkü değer</span><span data-l="en">Net present value</span></li><li><span data-l="tr">Senaryo analizi</span><span data-l="en">Scenario analysis</span></li><li><span data-l="tr">Kapasite yatırımı</span><span data-l="en">Capacity investment</span></li></ul>
+            <div class="p-baglanti">
+              <a class="btn birincil dene" href="yatirim-karari.html"><span data-l="tr">Notu oku, varsayımları değiştir</span><span data-l="en">Read the memo, change the assumptions</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="kod" href="https://github.com/aliberkkirak/kirak-yatirim-karari" target="_blank" rel="noopener"><span data-l="tr">Kod ve veri · GitHub</span><span data-l="en">Code and data · GitHub</span> →</a>
+            </div>
+          </div>
+        </article>
+        <article class="proje genis">
+          <button class="shot" type="button" data-i="7" aria-label="Büyüt">
             <img src="assets/proje/ai-hoca.png" alt="Yapay zekâyla kurulan eğitim sisteminin nasıl çalıştığını gösteren şema" width="1920" height="1080" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
@@ -307,7 +353,7 @@
           </div>
         </article>
       </div>
-      <div class="kaydir" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="kaydir" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
   </section>
 

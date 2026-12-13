@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Üretim Kokpiti · Ali Berk Kırak</title>
+<meta name="description" content="Kurgusal Kırak Metal'in dört hattı ve yedi makinesi için OEE kokpiti: tesis akışı, zaman hesabı, duruş nedenleri ve açık iş emirleri.">
+<meta name="theme-color" content="#0F100E">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://aliberk.cv/uretim-kokpiti.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aliberk.cv/uretim-kokpiti.html">
+<meta property="og:title" content="Üretim Kokpiti · Ali Berk Kırak">
+<meta property="og:description" content="Dört hat, yedi makine, Ocak–Ekim 2026: OEE, kayıplar, duruş nedenleri ve üç iş emri.">
+<meta property="og:image" content="https://aliberk.cv/assets/proje/kokpit.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+  (function () {
+    var d = document.documentElement, l;
+    var q = /[?&]lang=(tr|en)\b/.exec(location.search);
+    if (q) l = q[1];
+    else try { l = localStorage.getItem("lang"); } catch (e) {}
+    if (l !== "tr" && l !== "en") l = /^tr/i.test(navigator.language || "tr") ? "tr" : "en";
+    d.setAttribute("data-lang", l); d.lang = l;
+  })();
+</script>
+<link rel="preload" href="assets/fonts/JetBrainsMono-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/kokpit.css">
+</head>
+<body>
+<header class="bar">
+  <a class="bar-geri" href="index.html#projeler">←<span data-l="tr"> Projeler</span><span data-l="en"> Projects</span></a>
+  <div class="bar-marka"><b>KIRAK</b><i>/</i><span data-l="tr">ÜRETİM KOKPİTİ</span><span data-l="en">PRODUCTION COCKPIT</span></div>
+  <div class="bar-kontrol">
+    <div class="anah" role="radiogroup" data-f="donem" aria-label="Dönem / Period">
+      <button type="button" role="radio" data-v="yil"><span data-l="tr">OCA–EKİ</span><span data-l="en">JAN–OCT</span></button>
+      <button type="button" role="radio" data-v="son3"><span data-l="tr">SON 3 AY</span><span data-l="en">LAST 3M</span></button>
+      <button type="button" role="radio" data-v="10"><span data-l="tr">EKİM</span><span data-l="en">OCT</span></button>
+    </div>
+    <div class="anah" role="radiogroup" data-f="vardiya" aria-label="Vardiya / Shift">
+      <button type="button" role="radio" data-v="tum"><span data-l="tr">TÜM</span><span data-l="en">ALL</span></button>
+      <button type="button" role="radio" data-v="Sabah"><span data-l="tr">SABAH</span><span data-l="en">DAY</span></button>
+      <button type="button" role="radio" data-v="Akşam"><span data-l="tr">AKŞAM</span><span data-l="en">EVE</span></button>
+      <button type="button" role="radio" data-v="Gece"><span data-l="tr">GECE</span><span data-l="en">NIGHT</span></button>
+    </div>
+    <div class="anah dil" role="group" aria-label="Dil / Language">
+      <button type="button" data-set="tr">TR</button>
+      <button type="button" data-set="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="sahne">
+  <section class="baslik">
+    <div>
+      <h1><span data-l="tr">Hat durum panosu</span><span data-l="en">Line status board</span></h1>
+      <p class="kapsam" id="kapsam"></p>
+    </div>
+    <p class="aciklama"><span data-l="tr">Kırak Metal'in dört hattı, yedi makinesi. Vardiya kayıtlarından OEE: süre nereye gidiyor, hangi makine kaybettiriyor, kimin işi. Bir hatta tıklayınca bütün pano o hatta odaklanır.</span><span data-l="en">Kırak Metal's four lines and seven machines. OEE from shift records: where the time goes, which machine loses it, whose job it is. Click a line to focus the whole board on it.</span></p>
+  </section>
+
+  <section class="akis" aria-label="Tesis akışı / Plant flow">
+    <div class="akis-ust"><span class="etk"><span data-l="tr">TESİS AKIŞI · OEE</span><span data-l="en">PLANT FLOW · OEE</span></span><span class="lamba-lej"><i class="l-y"></i>≥77 <i class="l-s"></i>70–77 <i class="l-k"></i>&lt;70</span></div>
+    <div class="akis-hat" id="akis"></div>
+  </section>
+
+  <section class="izgara">
+    <div class="blok b-oee">
+      <p class="etk"><span data-l="tr">OEE · SEÇİLİ KAPSAM</span><span data-l="en">OEE · SELECTED SCOPE</span></p>
+      <p class="oee-say" id="oeeSay"></p>
+      <p class="oee-fark" id="oeeFark"></p>
+      <div class="denklem" id="denklem"></div>
+      <dl class="ozet" id="ozet"></dl>
+    </div>
+    <div class="blok b-zaman">
+      <p class="etk"><span data-l="tr">ZAMAN HESABI · PLANLANAN SÜRE NEREYE GİTTİ</span><span data-l="en">TIME LEDGER · WHERE THE SCHEDULED TIME WENT</span></p>
+      <div class="serit" id="serit"></div>
+      <table class="defter" id="defter"></table>
+    </div>
+    <div class="blok b-neden">
+      <p class="etk"><span data-l="tr">DURUŞ NEDENLERİ · SAAT</span><span data-l="en">DOWNTIME REASONS · HOURS</span></p>
+      <div class="tablo-kap"><table class="neden" id="neden"></table></div>
+    </div>
+    <div class="blok b-trend">
+      <div class="trend-ust">
+        <p class="etk"><span data-l="tr">AYLIK · HAT BAZINDA</span><span data-l="en">MONTHLY · BY LINE</span></p>
+        <div class="anah kucuk" role="radiogroup" data-f="olcu" aria-label="Ölçü / Metric">
+          <button type="button" role="radio" data-v="OEE">OEE</button>
+          <button type="button" role="radio" data-v="A"><span data-l="tr">KULL.</span><span data-l="en">AVAIL.</span></button>
+          <button type="button" role="radio" data-v="P">PERF.</button>
+          <button type="button" role="radio" data-v="Q"><span data-l="tr">KALİTE</span><span data-l="en">QUALITY</span></button>
+        </div>
+      </div>
+      <div id="trend"></div>
+    </div>
+  </section>
+
+  <section class="emirler">
+    <div class="emir-bas">
+      <h2><span data-l="tr">Açık iş emirleri</span><span data-l="en">Open work orders</span></h2>
+      <p><span data-l="tr">Veriden çıkan üç bulgu; sorumlu bölüm ve önerilen aksiyonla.</span><span data-l="en">Three findings from the data, with the owning department and the proposed action.</span></p>
+    </div>
+    <div class="emir-liste" id="emirler"></div>
+  </section>
+
+  <section class="yontem">
+    <h2><span data-l="tr">Yöntem</span><span data-l="en">Method</span></h2>
+    <div class="yontem-kol">
+      <p><b>01</b> <span data-l="tr">Veri: vardiya × makine × ürün üretim kayıtları (planlanan süre, ideal çevrim, üretilen, hatalı) ve duruş kayıtları (kod, dakika); bir MES dökümü gibi, 2.890 üretim ve 6.172 duruş satırı.</span><span data-l="en">Data: shift × machine × product records (scheduled time, ideal cycle, produced, defective) and downtime records (code, minutes), like an MES export: 2,890 production and 6,172 downtime rows.</span></p>
+      <p><b>02</b> <span data-l="tr">Planlı üretim süresi = planlanan − planlı duruş. Kullanılabilirlik = çalışma ÷ planlı üretim süresi; performans = ideal çevrim × üretilen ÷ çalışma; kalite = sağlam ÷ üretilen. Toplarken oran ortalanmaz: süre ve adetler toplanır, oran sonra hesaplanır.</span><span data-l="en">Planned production time = scheduled − planned stops. Availability = run ÷ planned production time; performance = ideal cycle × produced ÷ run; quality = good ÷ produced. Ratios are never averaged: times and counts are summed first.</span></p>
+      <p><b>03</b> <span data-l="tr">Aynı dört hat Üretim Planlama ve 4. Pres projelerinde. Kırak Metal kurgusal bir şirket; veri eğitim için üretildi. Kokpit yapay zekâ desteğiyle kuruldu; iş sorusu, ölçüler ve yorum benim.</span><span data-l="en">The same four lines appear in the Production Planning and 4th Press projects. Kırak Metal is fictional; the data was generated for training. Built with AI assistance; the question, metrics and reading are mine.</span></p>
+    </div>
+    <a class="kod" href="https://github.com/aliberkkirak/kirak-uretim-kokpiti" target="_blank" rel="noopener"><span data-l="tr">KOD VE VERİ · GITHUB →</span><span data-l="en">CODE AND DATA · GITHUB →</span></a>
+  </section>
+</main>
+
+<script src="assets/kokpit-veri.js"></script>
+<script src="assets/kokpit.js"></script>
+</body>
+</html>
