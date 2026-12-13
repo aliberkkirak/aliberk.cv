@@ -20,11 +20,15 @@ Ali Berk kendini "veri analisti" olarak değil, işletmeci olarak tanımlıyor. 
 
 Dürüstlüğe önem veriyor. Bitirmediği sertifikaları "sürdürdüğüm eğitimler" diye yazıyor. Yapay zekâ desteğiyle kurduğu projelerde bunu açıkça belirtiyor ve hangi kısmın kendisine ait olduğunu (soru, yöntem, iş yorumu, karar) ayırıyor. Proje verilerinin kurgusal olduğunu da her projede söylüyor.
 
+Farklı ortamlara uyum sağlayabiliyor: Erasmus+ ile bir dönemi Polonya'da geçirdi, ikinci dönemi İtalya'da okuyacak; uluslararası bir sınıfta İngilizce çalışmaya alışkın.
+
 Kendi kendine öğrenen biri. Videodan iyi öğrenemediğini fark edince yapay zekâ ile kendine kişisel bir eğitim ortamı kurdurdu (Future Camp, aşağıda) ve Excel, SQL, Power BI, finans ve işletme konularını onunla çalışıyor.
 
 ## Eğitim
 
 - **İşletme, Lisans:** Nuh Naci Yazgan Üniversitesi, 2024–2028, 3. sınıf, GANO 3,14 / 4,00
+- **Erasmus+ öğrenim hareketliliği (tamamlandı):** Radom, Polonya, 2026 bahar dönemi (İşletme 2. sınıf)
+- **Erasmus+ öğrenim hareketliliği (kabul edildi):** Università degli Studi della Campania "Luigi Vanvitelli", Ekonomi Bölümü, Caserta, İtalya, Şubat–Temmuz 2027 (İşletme 3. sınıf bahar dönemi). Alacağı dersler: proje bütçeleme ve maliyet kontrolü, finansal planlama, stratejik analiz, planlama ve kontrol, İtalyanca.
 - **İngiliz Dili ve Edebiyatı:** Kafkas Üniversitesi, 2018–2021
 - **Sürdürdüğü eğitimler (tamamlanmadı):** Google Project Management Professional Certificate (Google · Coursera), SQL Ultimate Course (Data with Baraa · Udemy), Power BI (Data with Baraa)
 
@@ -71,7 +75,7 @@ Tüm projeler kurgusal bir imalat şirketi olan "Kırak Metal" için eğitim ama
 - İşletme bütünlüğü: satış, operasyon, finans ve insan kaynağının birbirine bağlı olduğunu görmek
 - Veriyle karar: dağınık veriyi "ne oldu, neden oldu, ne yapalım" sorularına cevap veren tablolara çevirmek, bulguyu sorumlu departmana bağlamak
 - Yapay zekâyı iş aracı olarak kullanmak: ihtiyacı tanımlamak, yönlendirmek, sonucu test etmek ve bunu açıkça söylemek
-- İngilizce C1: uluslararası müşteri ve kaynaklarla çalışabilir
+- İngilizce C1 ve iki Erasmus+ dönemi (Polonya, İtalya): uluslararası ekip, müşteri ve kaynaklarla çalışabilir
 
 ---
 
@@ -87,7 +91,7 @@ This file is a plain-text summary of aliberk.cv for AI tools and candidate scree
 
 **Who he is.** He describes himself as a business person, not a "data analyst". He learned how work runs on the shop floor first: from setting up packaging machines to preparing customer quotations. Every project of his starts with a business question and ends by tying the finding to the department responsible. He is careful about honesty: unfinished certificates are listed as "in progress", AI-assisted projects are labelled as such, with his own part (question, method, business reading, decision) stated, and the project data is clearly marked as fictional.
 
-**Education.** BA Business Administration, Nuh Naci Yazgan University, 2024–2028, 3rd year, GPA 3.14/4.00 · English Language and Literature, Kafkas University, 2018–2021 · In progress (not completed): Google Project Management Professional Certificate (Coursera), SQL Ultimate Course and Power BI (Data with Baraa).
+**Education.** BA Business Administration, Nuh Naci Yazgan University, 2024–2028, 3rd year, GPA 3.14/4.00 · Erasmus+ exchange, Radom, Poland, spring 2026 (completed) · Erasmus+ exchange, Università degli Studi della Campania "Luigi Vanvitelli", Department of Economics, Caserta, Italy, Feb–Jul 2027 (accepted; project budgeting and cost control, financial planning, strategic analysis, planning and control) · English Language and Literature, Kafkas University, 2018–2021 · In progress (not completed): Google Project Management Professional Certificate (Coursera), SQL Ultimate Course and Power BI (Data with Baraa).
 
 **Experience.** Kumtel Gıda (food manufacturing), Türkiye, Operations and Business Support, Feb 2025 – Feb 2026. Joined as an intern, hired full-time on performance. Sales and marketing (client meetings, quotations, trade fairs); IT (computer, printer and packaging machine setup, system support); graphic design (catalogue, social media, labels, packaging).
 

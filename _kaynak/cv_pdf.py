@@ -47,6 +47,7 @@ TR = dict(
     ],
     devam="",
     egitim=[("2024 – 2028", "İşletme, Lisans", "Nuh Naci Yazgan Üniversitesi · 3. sınıf · GANO 3,14 / 4,00"),
+            ("2026 · 2027", "Erasmus+ (iki dönem)", "Radom, Polonya (2026 bahar) · Univ. Vanvitelli, Caserta, İtalya (2027 bahar, kabul)"),
             ("2018 – 2021", "İngiliz Dili ve Edebiyatı", "Kafkas Üniversitesi")],
     surdur=["Google Project Management Professional Certificate · Coursera", "SQL Ultimate Course · Data with Baraa, Udemy", "Power BI · Data with Baraa"],
     is_yet=["Müşteri görüşmesi ve teklif hazırlama", "Fuar ve pazarlama çalışmaları", "Proje yönetimi", "Birimler arası koordinasyon", "Grafik tasarım ve BT desteği"],
@@ -91,6 +92,7 @@ EN = dict(
     ],
     devam="",
     egitim=[("2024 – 2028", "BA, Business Administration", "Nuh Naci Yazgan University · 3rd year · GPA 3.14 / 4.00"),
+            ("2026 · 2027", "Erasmus+ (two semesters)", "Radom, Poland (spring 2026) · Univ. Vanvitelli, Caserta, Italy (spring 2027, accepted)"),
             ("2018 – 2021", "English Language and Literature", "Kafkas University")],
     surdur=["Google Project Management Professional Certificate · Coursera", "SQL Ultimate Course · Data with Baraa, Udemy", "Power BI · Data with Baraa"],
     is_yet=["Client meetings and quotations", "Trade fairs and marketing", "Project management", "Cross-department coordination", "Graphic design and IT support"],
@@ -104,13 +106,13 @@ EN = dict(
 CSS = """
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,sans-serif;color:#1d2433;font-size:8.6pt;line-height:1.3;width:210mm;padding:10mm 15mm 7mm}
+body{font-family:Inter,sans-serif;color:#1d2433;font-size:8.6pt;line-height:1.3;width:210mm;padding:9mm 15mm 5mm}
 h1{font-family:'EB Garamond',serif;font-weight:600;font-size:27pt;color:#1C3F94;line-height:1}
 .unvan{margin-top:5px;font-size:10pt;font-weight:600;color:#1C3F94;letter-spacing:.02em}
 .ilet{margin-top:6px;color:#4a5468;font-size:9pt}
 .ilet b{color:#1d2433;font-weight:600}
 .ozet{margin-top:10px;padding-top:10px;border-top:2px solid #1C3F94}
-h2{font-family:'EB Garamond',serif;font-weight:600;font-size:14pt;color:#1C3F94;margin:9px 0 3px;padding-bottom:2px;border-bottom:1px solid #d5dbe8}
+h2{font-family:'EB Garamond',serif;font-weight:600;font-size:14pt;color:#1C3F94;margin:7px 0 3px;padding-bottom:2px;border-bottom:1px solid #d5dbe8}
 .satir{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .ad{font-weight:650}
 .tarih{color:#5a6478;font-size:8.8pt;white-space:nowrap}
