@@ -53,7 +53,7 @@ TR = dict(
     is_yet=["Müşteri görüşmesi ve teklif hazırlama", "Fuar ve pazarlama çalışmaları", "Proje yönetimi", "Birimler arası koordinasyon", "Grafik tasarım ve BT desteği"],
     araclar=[("Excel", "Orta", "Özet tablo · Arama fonksiyonları · Grafik"),
              ("Power BI", "Gelişiyor", "Power Query · Veri modeli · DAX"),
-             ("SQL", "Gelişiyor", "SQL Server · JOIN · GROUP BY · Alt sorgu")],
+             ("SQL", "Gelişiyor", "")],
     diller=[("Türkçe", "Ana dil"), ("İngilizce", "C1")],
     b_is="İş", b_arac="Analitik araçlar",
 )
@@ -98,7 +98,7 @@ EN = dict(
     is_yet=["Client meetings and quotations", "Trade fairs and marketing", "Project management", "Cross-department coordination", "Graphic design and IT support"],
     araclar=[("Excel", "Intermediate", "Pivot tables · Lookups · Charts"),
              ("Power BI", "Developing", "Power Query · Data modelling · DAX"),
-             ("SQL", "Developing", "SQL Server · JOIN · GROUP BY · Subqueries")],
+             ("SQL", "Developing", "")],
     diller=[("Turkish", "Native"), ("English", "C1")],
     b_is="Business", b_arac="Analytical tools",
 )
@@ -154,7 +154,7 @@ def html(d):
     p.append(f'<h2>{d["b_yetkinlik"]}</h2><div class="iki"><div><div class="ad">{d["b_is"]}</div><ul>'
              + "".join(f'<li>{e(s)}</li>' for s in d["is_yet"]) + '</ul></div>'
              f'<div><div class="ad">{d["b_arac"]}</div><ul>'
-             + "".join(f'<li><b>{a}</b> <span class="k">({s})</span>: {e(x)}</li>' for a, s, x in d["araclar"]) + '</ul>'
+             + "".join(f'<li><b>{a}</b> <span class="k">({s})</span>' + (f': {e(x)}' if x else '') + '</li>' for a, s, x in d["araclar"]) + '</ul>'
              f'<div class="ad" style="margin-top:6px">{d["b_dil"]}</div><div>'
              + " · ".join(f'{a} <span class="k">({b})</span>' for a, b in d["diller"]) + '</div></div></div>')
     p.append('</body></html>')

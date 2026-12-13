@@ -51,7 +51,7 @@ Bu iş ona birimlerin birbirine nasıl bağlandığını, bir işin satıştan �
 **Analitik araçlar (kendi beyanı, abartısız):**
 - Excel: orta (özet tablo, arama fonksiyonları, grafik)
 - Power BI: gelişiyor (Power Query, veri modeli, DAX)
-- SQL: gelişiyor (SQL Server, SELECT, filtreleme, JOIN, GROUP BY, DDL/DML)
+- SQL: gelişiyor
 - Python: kendi becerisi olarak listelemiyor; Python projeleri yapay zekâ desteğiyle kuruldu (aşağıda)
 
 **Diller:** Türkçe (ana dil), İngilizce (C1)
@@ -95,7 +95,7 @@ This file is a plain-text summary of aliberk.cv for AI tools and candidate scree
 
 **Experience.** Kumtel Gıda (food manufacturing), Türkiye, Operations and Business Support, Feb 2025 – Feb 2026. Joined as an intern, hired full-time on performance. Sales and marketing (client meetings, quotations, trade fairs); IT (computer, printer and packaging machine setup, system support); graphic design (catalogue, social media, labels, packaging).
 
-**Skills.** Business: client meetings and quotations, trade fair and marketing work, project management, cross-department coordination, graphic design and IT support. Analytics (self-assessed): Excel intermediate; Power BI developing (Power Query, data model, DAX); SQL developing (SQL Server, SELECT, filtering, JOIN, GROUP BY). Python is not listed as his own skill; the Python projects were built with AI assistance. Languages: Turkish (native), English (C1).
+**Skills.** Business: client meetings and quotations, trade fair and marketing work, project management, cross-department coordination, graphic design and IT support. Analytics (self-assessed): Excel intermediate; Power BI developing (Power Query, data model, DAX); SQL developing. Python is not listed as his own skill; the Python projects were built with AI assistance. Languages: Turkish (native), English (C1).
 
 **Projects** (fictional manufacturer "Kırak Metal", data generated for training; code on GitHub):
 1. Sales Performance Dashboard (Power BI): revenue up 21.3% but prices up 24%, orders down 1.2%, margin down 1.7 points; growth comes from price; real growth from Export and Marmara.
