@@ -85,6 +85,12 @@
       "name": "Bütçe ve Gerçekleşen",
       "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
       "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Excel’de önceki yılın ay ve bölge verisinden, zam ve hacim varsayımlarıyla 2026 bütçesi kuran bir model hazırladı; Ocak–Ekim’de bütçenin %6,8 altında kalındığını, açığın hacimden ve Akdeniz, Ege, Güneydoğu’dan geldiğini gösterdi. Model yapay zekâ desteğiyle kuruldu."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Üretim Planlama",
+      "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Python’da üç yıllık sipariş geçmişinden makine öğrenmesiyle 13 haftalık talep tahmini, OEE ile hat kapasitesi ve doğrusal programlamayla üretim planı. Darboğazın soğuk dövme hattı olduğunu ve döküm bakım haftasına stokla hazırlanılması gerektiğini gösterdi; plan, talebi haftası haftasına karşılamaya göre 13 haftalık ek maliyeti %78 düşürüyor. Yapay zekâ desteğiyle kuruldu."
     }
   ]
 }
@@ -146,7 +152,7 @@
           <div><dt><span class="say" data-hedef="1">1</span><small> <span data-l="tr">yıl</span><span data-l="en">yr</span></small></dt><dd><span data-l="tr">imalatta iş deneyimi, stajdan kadroya</span><span data-l="en">in manufacturing, from intern to full-time</span></dd></div>
           <div><dt><span data-l="tr">3,14</span><span data-l="en">3.14</span></dt><dd><span data-l="tr">GANO · İşletme 3. sınıf</span><span data-l="en">GPA · Business, 3rd year</span></dd></div>
           <div><dt>C1</dt><dd><span data-l="tr">İngilizce</span><span data-l="en">English</span></dd></div>
-          <div><dt><span class="say" data-hedef="4">4</span></dt><dd><span data-l="tr">veri projesi: satış, iade, müşteri, bütçe</span><span data-l="en">data projects: sales, returns, customers, budget</span></dd></div>
+          <div><dt><span class="say" data-hedef="5">5</span></dt><dd><span data-l="tr">veri projesi: satış, iade, müşteri, bütçe, üretim planı</span><span data-l="en">data projects: sales, returns, customers, budget, production plan</span></dd></div>
         </dl>
       </aside>
     </div>
@@ -272,6 +278,20 @@
         </article>
         <article class="proje genis">
           <button class="shot" type="button" data-i="4" aria-label="Büyüt">
+            <img src="assets/proje/python-uretim-plani.png" alt="Python'da çıkan 13 haftalık üretim planı: dört hattın haftalık kapasitesi, talebi ve planlanan üretimi" width="1951" height="1079" loading="lazy">
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </button>
+          <div class="p-govde">
+            <span class="etiket">Python</span>
+            <h3><span data-l="tr">Üretim Planlama</span><span data-l="en">Production Planning</span></h3>
+            <p class="soru"><span data-l="tr">Önümüzdeki 13 haftanın siparişlerini mevcut hatlarla karşılayabilir miyiz?</span><span data-l="en">Can our lines meet the next 13 weeks of orders?</span></p>
+            <p><span data-l="tr">Üç yıllık siparişten makine öğrenmesiyle 13 haftalık talep tahmini, OEE ile hat kapasitesi ve doğrusal programlamayla en ucuz plan. Darboğaz tek: soğuk dövme hattı. Kasım'ın boş haftalarında öne çekilince fasona gerek kalmıyor. Döküm bakım haftasına stokla girilirse 81 parçalık gecikme önleniyor. Talebi haftası haftasına karşılamaya göre ek maliyet %78 düşüyor. Yapay zekâ desteğiyle kuruldu; soruyu, yöntemi ve iş yorumunu ben belirledim.</span><span data-l="en">A 13-week demand forecast from three years of orders with machine learning, line capacity from OEE, and the cheapest plan from linear programming. There is one bottleneck: cold forging. Building ahead in November's quieter weeks removes the need for subcontracting, and entering the casting maintenance week with stock avoids 81 late parts. Compared with meeting demand week by week, extra cost falls 78%. Built with AI assistance; I set the question, the method and the business reading.</span></p>
+            <ul class="araclar"><li><span data-l="tr">Talep tahmini</span><span data-l="en">Demand forecasting</span></li><li><span data-l="tr">Kapasite ve OEE</span><span data-l="en">Capacity and OEE</span></li><li><span data-l="tr">Doğrusal programlama</span><span data-l="en">Linear programming</span></li></ul>
+            <a class="kod" href="https://github.com/aliberkkirak/kirak-uretim-planlama" target="_blank" rel="noopener"><span data-l="tr">Kod ve adımlar · GitHub</span><span data-l="en">Code and steps · GitHub</span> →</a>
+          </div>
+        </article>
+        <article class="proje genis">
+          <button class="shot" type="button" data-i="5" aria-label="Büyüt">
             <img src="assets/proje/ai-hoca.png" alt="Yapay zekâyla kurulan eğitim sisteminin nasıl çalıştığını gösteren şema" width="1920" height="1080" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
@@ -284,7 +304,7 @@
           </div>
         </article>
       </div>
-      <div class="kaydir" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+      <div class="kaydir" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
     </div>
   </section>
 

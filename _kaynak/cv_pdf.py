@@ -38,6 +38,9 @@ TR = dict(
          "fiyat tuttu, hacim tutmadı; açık Akdeniz, Ege ve Güneydoğu'dan. Yapay zekâ desteğiyle kuruldu; yöntem ve yorum benim."),
         ("Müşteri Değer Analizi", "SQL Server", "Ciromuzun çoğunu hangi müşteriler getiriyor?",
          "Üç tabloyu birleştirip 32 müşteriyi ciroya ve paya göre sıralayan sorgu. İlk dört müşteri cironun %55,4'ünü getiriyor."),
+        ("Üretim Planlama", "Python · makine öğrenmesi · optimizasyon", "13 haftanın siparişini mevcut hatlarla karşılayabilir miyiz?",
+         "Talep tahmini, OEE ile kapasite, doğrusal programlamayla plan: darboğaz soğuk dövme hattı, boş haftalarda öne çekince "
+         "fason gerekmiyor, ek maliyet %78 düşüyor. Yapay zekâ desteğiyle; yöntem ve yorum benim."),
         ("Future Camp: Kendi Eğitim Sistemim", "Yapay zekâ · Claude Code", "Videodan öğrenemiyorsam, yapay zekâya bana göre bir hoca kurdurabilir miyim?",
          "Yedi alanda 240'tan fazla interaktif ders; görevleri açık dosyama bakarak kontrol ediyor. İhtiyacı tanımlayan, tasarlayan "
          "ve test eden bendim; kodu yapay zekâ yazdı."),
@@ -70,7 +73,7 @@ EN = dict(
     projeler=[
         ("Sales Performance Dashboard", "Power BI · Power Query · DAX", "Are we growing, and which region drives it?",
          "Cleaned three years of ERP exports and built a star schema. January–October 2026 revenue rose 21.3%, but prices went up 24%, "
-         "orders fell 1.2% and margin lost 1.7 points: the growth comes from price. Real growth is carried by Exports and Marmara."),
+         "orders fell 1.2% and margin lost 1.7 points: the growth comes from price, carried by Exports and Marmara."),
         ("Returns Analysis", "Power BI · DAX", "Which regions and products come back most, and why?",
          "Return rate (value / revenue) rose from 0.88% to 1.41% in 2026: out-of-tolerance cast parts since May (quality). The high rate in "
          "the East and South-East comes from transport damage (logistics). Built with AI assistance; the business reading is mine."),
@@ -79,6 +82,9 @@ EN = dict(
          "6.8% below budget: price held, volume did not. Built with AI assistance; the method and reading are mine."),
         ("Customer Value Analysis", "SQL Server", "Which customers bring in most of our revenue?",
          "A query joining three tables that ranks 32 customers by revenue and share. The top four bring in 55.4% of revenue."),
+        ("Production Planning", "Python · machine learning · optimisation", "Can our lines meet the next 13 weeks of orders?",
+         "Demand forecast, capacity from OEE, linear-programming plan: cold forging is the bottleneck, building ahead in quiet weeks "
+         "removes subcontracting, extra cost falls 78%. Built with AI assistance; method and reading are mine."),
         ("Future Camp: My Own Training System", "AI · Claude Code", "If videos don't work for me, can I get AI to build me a tutor of my own?",
          "Over 240 interactive lessons across seven areas; it checks tasks against the file I have open. I defined the need, "
          "designed and tested it; the AI wrote the code."),
@@ -98,7 +104,7 @@ EN = dict(
 CSS = """
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,sans-serif;color:#1d2433;font-size:8.8pt;line-height:1.34;width:210mm;padding:11mm 15mm 8mm}
+body{font-family:Inter,sans-serif;color:#1d2433;font-size:8.6pt;line-height:1.3;width:210mm;padding:10mm 15mm 7mm}
 h1{font-family:'EB Garamond',serif;font-weight:600;font-size:27pt;color:#1C3F94;line-height:1}
 .unvan{margin-top:5px;font-size:10pt;font-weight:600;color:#1C3F94;letter-spacing:.02em}
 .ilet{margin-top:6px;color:#4a5468;font-size:9pt}
