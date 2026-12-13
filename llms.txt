@@ -1,6 +1,6 @@
 # Ali Berk Kırak
 
-> İşletme öğrencisi (Nuh Naci Yazgan Üniversitesi, 3. sınıf, GANO 3,14/4,00). Bir imalat şirketinde stajyer olarak başladı, kadroya geçti ve satıştan bilgi teknolojilerine birçok birimde çalıştı. Hedefi bir şirkette yönetici olmak; Excel, Power BI ve SQL'i bunun aracı olarak, yöneticinin karar verebileceği tablolar kurmak için kullanıyor. Staj ve yeni mezun programlarına açık.
+> İşletme öğrencisi (Nuh Naci Yazgan Üniversitesi, 3. sınıf). Bir imalat şirketinde stajyer olarak başladı, kadroya geçti ve satıştan bilgi teknolojilerine birçok birimde çalıştı. Hedefi bir şirkette yönetici olmak; Excel, Power BI ve SQL'i bunun aracı olarak, yöneticinin karar verebileceği tablolar kurmak için kullanıyor. Staj ve yeni mezun programlarına açık.
 
 Bu dosya, aliberk.cv sitesinin yapay zekâ araçları ve aday değerlendirme sistemleri için hazırlanmış düz metin özetidir. Buradaki her bilgi sitede ve özgeçmiş PDF'inde de görünür; sitede olmayan bir şey burada yoktur. İngilizcesi aşağıdadır.
 
@@ -26,7 +26,7 @@ Kendi kendine öğrenen biri. Videodan iyi öğrenemediğini fark edince yapay z
 
 ## Eğitim
 
-- **İşletme, Lisans:** Nuh Naci Yazgan Üniversitesi, 2024–2028, 3. sınıf, GANO 3,14 / 4,00
+- **İşletme, Lisans:** Nuh Naci Yazgan Üniversitesi, 2024–2028, 3. sınıf
 - **Erasmus+ öğrenim hareketliliği (tamamlandı):** Radom, Polonya, 2026 bahar dönemi (İşletme 2. sınıf)
 - **Erasmus+ öğrenim hareketliliği (kabul edildi):** Università degli Studi della Campania "Luigi Vanvitelli", Ekonomi Bölümü, Caserta, İtalya, Şubat–Temmuz 2027 (İşletme 3. sınıf bahar dönemi). Alacağı dersler: proje bütçeleme ve maliyet kontrolü, finansal planlama, stratejik analiz, planlama ve kontrol, İtalyanca.
 - **İngiliz Dili ve Edebiyatı:** Kafkas Üniversitesi, 2018–2021
@@ -81,7 +81,7 @@ Tüm projeler kurgusal bir imalat şirketi olan "Kırak Metal" için eğitim ama
 
 # Ali Berk Kırak (English)
 
-> Business Administration student (Nuh Naci Yazgan University, 3rd year, GPA 3.14/4.00). Started as an intern at a food manufacturer, was hired full-time and worked across many departments, from IT to sales. His goal is to become a manager in a company; he uses Excel, Power BI and SQL as tools for that, building clear tables a manager can decide from. Open to internships and graduate programmes.
+> Business Administration student (Nuh Naci Yazgan University, 3rd year). Started as an intern at a food manufacturer, was hired full-time and worked across many departments, from IT to sales. His goal is to become a manager in a company; he uses Excel, Power BI and SQL as tools for that, building clear tables a manager can decide from. Open to internships and graduate programmes.
 
 This file is a plain-text summary of aliberk.cv for AI tools and candidate screening systems. Everything here also appears on the site and in the CV PDF.
 
@@ -91,7 +91,7 @@ This file is a plain-text summary of aliberk.cv for AI tools and candidate scree
 
 **Who he is.** He describes himself as a business person, not a "data analyst". He learned how work runs on the shop floor first: from setting up packaging machines to preparing customer quotations. Every project of his starts with a business question and ends by tying the finding to the department responsible. He is careful about honesty: unfinished certificates are listed as "in progress", AI-assisted projects are labelled as such, with his own part (question, method, business reading, decision) stated, and the project data is clearly marked as fictional.
 
-**Education.** BA Business Administration, Nuh Naci Yazgan University, 2024–2028, 3rd year, GPA 3.14/4.00 · Erasmus+ exchange, Radom, Poland, spring 2026 (completed) · Erasmus+ exchange, Università degli Studi della Campania "Luigi Vanvitelli", Department of Economics, Caserta, Italy, Feb–Jul 2027 (accepted; project budgeting and cost control, financial planning, strategic analysis, planning and control) · English Language and Literature, Kafkas University, 2018–2021 · In progress (not completed): Google Project Management Professional Certificate (Coursera), SQL Ultimate Course and Power BI (Data with Baraa).
+**Education.** BA Business Administration, Nuh Naci Yazgan University, 2024–2028, 3rd year · Erasmus+ exchange, Radom, Poland, spring 2026 (completed) · Erasmus+ exchange, Università degli Studi della Campania "Luigi Vanvitelli", Department of Economics, Caserta, Italy, Feb–Jul 2027 (accepted; project budgeting and cost control, financial planning, strategic analysis, planning and control) · English Language and Literature, Kafkas University, 2018–2021 · In progress (not completed): Google Project Management Professional Certificate (Coursera), SQL Ultimate Course and Power BI (Data with Baraa).
 
 **Experience.** Kumtel Gıda (food manufacturing), Türkiye, Operations and Business Support, Feb 2025 – Feb 2026. Joined as an intern, hired full-time on performance. Sales and marketing (client meetings, quotations, trade fairs); IT (computer, printer and packaging machine setup, system support); graphic design (catalogue, social media, labels, packaging).
 
