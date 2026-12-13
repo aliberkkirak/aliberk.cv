@@ -84,7 +84,7 @@
       "@type": "CreativeWork",
       "name": "Bütçe ve Gerçekleşen",
       "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
-      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Excel’de önceki yılın verilerinden bütçe oluşturan bir model kurdu. Gerçekleşen tutarları bütçeyle ay bazında karşılaştırarak hangi aylarda plandan sapıldığını görünür kıldı."
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Excel’de önceki yılın ay ve bölge verisinden, zam ve hacim varsayımlarıyla 2026 bütçesi kuran bir model hazırladı; Ocak–Ekim’de bütçenin %6,8 altında kalındığını, açığın hacimden ve Akdeniz, Ege, Güneydoğu’dan geldiğini gösterdi. Model yapay zekâ desteğiyle kuruldu."
     }
   ]
 }
@@ -258,15 +258,16 @@
         </article>
         <article class="proje">
           <button class="shot" type="button" data-i="3" aria-label="Büyüt">
-            <img src="assets/proje/excel-butce.png" alt="Excel bütçe ve gerçekleşen modeli" width="1920" height="1080" loading="lazy">
+            <img src="assets/proje/excel-butce-gercek.png" alt="Excel'de bütçe ve gerçekleşen panosu" width="1920" height="1020" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
           <div class="p-govde">
             <span class="etiket">Excel</span>
             <h3><span data-l="tr">Bütçe ve Gerçekleşen</span><span data-l="en">Budget vs Actual</span></h3>
-            <p class="soru"><span data-l="tr">Plandan hangi aylarda, ne kadar saptık?</span><span data-l="en">In which months did we miss the plan, and by how much?</span></p>
-            <p><span data-l="tr">Geçen yıldan bütçe kuran, gerçekleşeni ay ay karşılaştıran ve sapmayı gösteren model.</span><span data-l="en">A model that builds the budget from last year, compares actuals month by month and shows the variance.</span></p>
-            <ul class="araclar"><li><span data-l="tr">Formüller</span><span data-l="en">Formulas</span></li><li><span data-l="tr">Senaryo</span><span data-l="en">Scenarios</span></li><li><span data-l="tr">Grafik</span><span data-l="en">Charts</span></li></ul>
+            <p class="soru"><span data-l="tr">Plandan hangi aylarda, hangi bölgede, ne kadar saptık?</span><span data-l="en">Where did we miss the plan, in which months and regions, and by how much?</span></p>
+            <p><span data-l="tr">2026 bütçesini geçen yılın aynı ay ve bölgesinden, zam ve hacim hedefiyle kuran model; varsayımlar değişince her şey yeniden hesaplanıyor. Ocak–Ekim'de bütçenin %6,8 altında kalındı: fiyat varsayımı tuttu, hacim tutmadı. Marmara ve İhracat bütçeyi aştı; Akdeniz, Ege ve Güneydoğu %17–19 geride. Model yapay zekâ desteğiyle kuruldu; bütçe yöntemini ve iş yorumunu ben belirledim.</span><span data-l="en">A model that builds the 2026 budget from the same month and region last year, plus price and volume targets; change an assumption and everything recalculates. January–October came in 6.8% below budget: the price assumption held, volume did not. Marmara and Exports beat the budget; the Mediterranean, Aegean and South-East are 17–19% behind. Built with AI assistance; I set the budgeting method and the business reading.</span></p>
+            <ul class="araclar"><li><span data-l="tr">ÇOKETOPLA</span><span data-l="en">SUMIFS</span></li><li><span data-l="tr">Senaryo girdileri</span><span data-l="en">Scenario inputs</span></li><li><span data-l="tr">Koşullu biçim</span><span data-l="en">Conditional formatting</span></li></ul>
+            <a class="kod" href="https://github.com/aliberkkirak/kirak-butce-gerceklesen" target="_blank" rel="noopener"><span data-l="tr">Dosyalar ve adımlar · GitHub</span><span data-l="en">Files and steps · GitHub</span> →</a>
           </div>
         </article>
         <article class="proje genis">
