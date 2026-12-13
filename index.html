@@ -66,7 +66,7 @@
       "@type": "CreativeWork",
       "name": "Satış Performans Paneli",
       "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
-      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Üç yıllık satış verisini Power Query ile hazırladı. Power BI’da yıldız şema ve DAX kullanarak ciro, kâr ve bölge performansını inceledi. Eşit süreleri karşılaştırmak için iki yılın Ocak–Ekim dönemlerini aldı. Bu dönemde ciro 2025’te 95,8 milyon TL’den 2026’da 108,4 milyon TL’ye yükseldi."
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. Üç yıllık satış verisini Power Query ile hazırladı. Power BI’da yıldız şema ve DAX kullanarak ciro, kâr ve bölge performansını inceledi. Eşit süreleri karşılaştırmak için iki yılın Ocak–Ekim dönemlerini aldı. Bu dönemde ciro 55,8 milyon TL’den 67,7 milyon TL’ye, %21,3 yükseldi; ancak liste fiyatları %24 zamlandığı ve sipariş sayısı düştüğü için büyümenin fiyattan geldiğini gösterdi."
     },
     {
       "@type": "CreativeWork",
@@ -78,7 +78,7 @@
       "@type": "CreativeWork",
       "name": "Müşteri Değer Analizi",
       "author": { "@id": "https://aliberk.cv/#ali-berk-kirak" },
-      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. SQL Server’da dört tabloyu birleştirdi. Satışları müşteri bazında gruplandırıp toplam ciroyu hesaplayarak en çok ciro getiren müşterileri belirleyen bir sorgu yazdı."
+      "description": "Kurgusal Kırak Metal şirketi için eğitim amacıyla üretilen verilerle hazırlanmış portföy projesi. SQL Server’da üç tabloyu birleştirip 32 müşteriyi ciroya ve cirodaki payına göre sıralayan bir sorgu yazdı; ilk dört müşterinin cironun %55,4’ünü getirdiğini buldu."
     },
     {
       "@type": "CreativeWork",
@@ -225,6 +225,7 @@
             <p class="soru"><span data-l="tr">Büyüyor muyuz, büyümeyi hangi bölge taşıyor?</span><span data-l="en">Are we growing, and which region drives it?</span></p>
             <p><span data-l="tr">Üç yıllık ERP dökümünü Power Query'de temizleyip (tarih biçimi, iki kez aktarılmış satırlar, şehir yazımları) yıldız şemaya bağladım. Ocak–Ekim 2026 cirosu geçen yılın aynı dönemine göre %21,3 arttı; ama liste fiyatları %24 zamlandı, sipariş sayısı %1,2 düştü ve marj 1,7 puan eridi: büyüme fiyattan geliyor. Gerçek büyümeyi İhracat (%41) ve Marmara (%35) taşıyor.</span><span data-l="en">I cleaned three years of ERP exports in Power Query (date format, rows imported twice, inconsistent city names) and built a star schema. January–October 2026 revenue rose 21.3% on the same period last year, but list prices went up 24%, orders fell 1.2% and margin lost 1.7 points: the growth comes from price. Real growth is carried by Exports (41%) and Marmara (35%).</span></p>
             <ul class="araclar"><li>Power Query</li><li><span data-l="tr">Yıldız şema</span><span data-l="en">Star schema</span></li><li><span data-l="tr">DAX zaman karşılaştırması</span><span data-l="en">DAX time intelligence</span></li></ul>
+            <a class="kod" href="https://github.com/aliberkkirak/kirak-satis-paneli" target="_blank" rel="noopener"><span data-l="tr">Dosyalar ve adımlar · GitHub</span><span data-l="en">Files and steps · GitHub</span> →</a>
           </div>
         </article>
         <article class="proje">
@@ -251,6 +252,7 @@
             <p class="soru"><span data-l="tr">Ciromuzun çoğunu hangi müşteriler getiriyor?</span><span data-l="en">Which customers bring in most of our revenue?</span></p>
             <p><span data-l="tr">SQL Server'da üç tabloyu birleştirip 32 müşteriyi ciroya ve cirodaki payına göre sıralayan sorgu (Ocak 2025 – Eylül 2026). Sonuç: ilk dört müşteri cironun %55,4'ünü getiriyor; birini kaybetmek ciroda ciddi bir boşluk demek.</span><span data-l="en">A SQL Server query that joins three tables and ranks 32 customers by revenue and share of revenue (January 2025 – September 2026). Result: the top four customers bring in 55.4% of revenue, so losing one would leave a serious gap.</span></p>
             <ul class="araclar"><li>JOIN</li><li>GROUP BY</li><li><span data-l="tr">Alt sorgu</span><span data-l="en">Subquery</span></li></ul>
+            <a class="kod" href="https://github.com/aliberkkirak/musteri-deger-analizi" target="_blank" rel="noopener"><span data-l="tr">Dosyalar ve adımlar · GitHub</span><span data-l="en">Files and steps · GitHub</span> →</a>
           </div>
         </article>
         <article class="proje">
