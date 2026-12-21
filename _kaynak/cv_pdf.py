@@ -41,9 +41,9 @@ TR = dict(
         ("Üretim: Planlama, Kokpit, 4. Pres Kararı", "Python · tahmin · OEE · bugünkü değer", "Siparişi karşılayabilir miyiz, kapasiteyi ne kaybettiriyor, yeni pres alınmalı mı?",
          "Üç bağlı proje: 13 haftalık talep tahmini ve doğrusal programlı plan (ek maliyet −%78); makine bazında OEE ve duruş nedenleri "
          "(döküm hurdası, P2 kalıp değişimi); 8 yıllık yatırım notu: önce verimlilik, pres 2029'da. Yapay zekâ desteğiyle; sorular ve kararlar benim."),
-        ("Future Camp: Kendi Eğitim Sistemim", "Yapay zekâ · Claude Code", "Videodan öğrenemiyorsam, yapay zekâya bana göre bir hoca kurdurabilir miyim?",
-         "Yedi alanda 240'tan fazla interaktif ders; görevleri açık dosyama bakarak kontrol ediyor. İhtiyacı tanımlayan, tasarlayan "
-         "ve test eden bendim; kodu yapay zekâ yazdı."),
+        ("Future Camp: Kendi Eğitim Programımı Tasarladım", "Yapay zekâ · Claude, ChatGPT", "Veri, ERP ve yöneticilik becerilerini tek bir düzende, gerçek iş problemleri üzerinden nasıl öğrenirim?",
+         "Yapay zekâ araçlarını bir ekip gibi yöneterek 10 kurslu bir öğrenme platformu tasarladım; sırayı, kontrolleri ve kurslar arası "
+         "bağları ben belirledim. Görevleri gerçek programda yapıyorum, sistem açık dosyamı kontrol ediyor."),
     ],
     devam="",
     egitim=[("2024 – 2028", "İşletme, Lisans", "Nuh Naci Yazgan Üniversitesi · 3. sınıf"),
@@ -86,9 +86,9 @@ EN = dict(
         ("Production: Planning, Cockpit, Press Decision", "Python · forecasting · OEE · NPV", "Can we meet orders, what costs us capacity, should we buy a press?",
          "Three linked projects: a 13-week demand forecast and linear-programming plan (extra cost −78%); machine-level OEE and downtime "
          "causes; an 8-year investment memo: efficiency first, press in 2029. Built with AI; questions and decisions are mine."),
-        ("Future Camp: My Own Training System", "AI · Claude Code", "If videos don't work for me, can I get AI to build me a tutor of my own?",
-         "Over 240 interactive lessons across seven areas; it checks tasks against the file I have open. I defined the need, "
-         "designed and tested it; the AI wrote the code."),
+        ("Future Camp: I Designed My Own Training Program", "AI · Claude, ChatGPT", "How can I learn data, ERP and management skills in one structure, through real business problems?",
+         "Managing AI tools like a team, I designed a 10-course learning platform; I set the order, the checks and the links between "
+         "courses. I do each task in the real tool and the system checks my open file."),
     ],
     devam="",
     egitim=[("2024 – 2028", "BA, Business Administration", "Nuh Naci Yazgan University · 3rd year"),

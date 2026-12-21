@@ -62,9 +62,9 @@ pre{{margin:0;background:#1e1e1e;color:#d4d4d4;border-radius:10px;padding:14px 1
   </div>
 </div>
 <div class="alt">
-  <div><strong>240+</strong><span>interaktif ders</span></div>
-  <div><strong>7</strong><span>alan: Excel, SQL, Power BI, Python, finans, işletme, kapasite</span></div>
-  <div><strong>Ben + AI</strong><span>ihtiyaç, tasarım ve test benden; kod yapay zekâdan</span></div>
+  <div><strong>10</strong><span>kurs: SQL, Power BI, Excel, Python, finans, ERP, liderlik…</span></div>
+  <div><strong>1 şirket</strong><span>bütün derslerde aynı kurgu veri: Kırak Metal</span></div>
+  <div><strong>Ben + AI</strong><span>müfredat, sıra ve kontrol benden; kod ve içerik yapay zekâdan</span></div>
 </div>
 </body></html>"""
 

@@ -146,6 +146,17 @@ h3{font-size:18px;font-weight:650;letter-spacing:-.01em;line-height:1.3;color:#f
 .kod{align-self:flex-start;margin-top:12px;font-size:13.5px;font-weight:600;color:var(--pm);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
 .kod:hover{opacity:.75}
 .araclar li{font-size:12.5px;color:var(--yazi2);border:1px solid var(--cizgi2);border-radius:999px;padding:4px 11px}
+/* Proje kartında "Devamını oku" (Future Camp) */
+.devam{border-top:1px solid var(--cizgi);padding-top:8px}
+.devam summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--pm-y);padding:4px 0}
+.devam summary::-webkit-details-marker{display:none}
+.devam summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .25s var(--yumusak)}
+.devam[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.devam h4{margin:12px 0 6px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--yazi3)}
+.devam ul{display:flex;flex-direction:column;gap:8px}
+.devam li{position:relative;padding-left:16px;color:var(--yazi2);font-size:14.5px;line-height:1.55}
+.devam li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--pm-p)}
+.devam li strong{color:var(--yazi);font-weight:600}
 .kaydir{display:flex;justify-content:center;gap:6px;margin-top:4px}
 .kaydir i{width:6px;height:6px;border-radius:3px;background:var(--cizgi2);transition:width .3s var(--yumusak),background .3s}
 .kaydir i.on{width:20px;background:var(--pm-y)}
