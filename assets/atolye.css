@@ -94,6 +94,16 @@ time,.sertifika h3{color:var(--spot)}
 .alanlar div,.yetkin li,.zaman li,.sertifika li{padding:14px 0;border-top:1px solid var(--line)}
 .alanlar div{display:grid;grid-template-columns:30% 1fr;gap:12px}
 dt,strong{font-weight:630}
+#h-deneyim::after,#h-yetkinlik::after{
+ content:"";display:inline-block;width:.16em;height:.16em;margin-left:.065em;border-radius:50%;background:var(--red)
+}
+.alanlar dt,.y-kutu h3{display:flex;align-items:flex-start;gap:10px}
+.y-kutu h3 svg.konu-ikon,.alanlar dt svg.konu-ikon{flex:none;width:1em;height:1em;color:var(--red);margin-top:.1em}
+.alanlar dt svg.konu-ikon{width:18px;height:18px;margin-top:3px;stroke-width:2}
+.yetkin li{position:relative;padding-inline-start:17px}
+.yetkin li::before{
+ content:"";position:absolute;left:1px;top:calc(14px + .79em - 3px);width:6px;height:6px;background:var(--red);border-radius:50%
+}
 .yetkin,.iki-sutun{display:grid;grid-template-columns:1.1fr 1fr .72fr;gap:6%}
 .dil-liste li,.seviye li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px}
 .seviye small{flex-basis:100%;font-size:14px}
@@ -161,6 +171,7 @@ dt,strong{font-weight:630}
  .genis .p-govde{padding-top:16px}
  .yetkin{grid-template-columns:1fr 1fr;gap:32px}
  .alanlar div{grid-template-columns:1fr;gap:4px}
+ .alanlar dd{padding-inline-start:28px}
 }
 @media(max-width:735px){
  :root{--bar:63px}
