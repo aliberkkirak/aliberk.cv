@@ -38,9 +38,6 @@ TR = dict(
          "fiyat tuttu, hacim tutmadı; açık Akdeniz, Ege ve Güneydoğu'dan. Yapay zekâ desteğiyle kuruldu; yöntem ve yorum benim."),
         ("Müşteri Değer Analizi", "SQL Server", "Ciromuzun çoğunu hangi müşteriler getiriyor?",
          "Üç tabloyu birleştirip 32 müşteriyi ciroya ve paya göre sıralayan sorgu. İlk dört müşteri cironun %55,4'ünü getiriyor."),
-        ("Üretim: Planlama, Kokpit, 4. Pres Kararı", "Python · tahmin · OEE · bugünkü değer", "Siparişi karşılayabilir miyiz, kapasiteyi ne kaybettiriyor, yeni pres alınmalı mı?",
-         "Üç bağlı proje: 13 haftalık talep tahmini ve doğrusal programlı plan (ek maliyet −%78); makine bazında OEE ve duruş nedenleri "
-         "(döküm hurdası, P2 kalıp değişimi); 8 yıllık yatırım notu: önce verimlilik, pres 2029'da. Yapay zekâ desteğiyle; sorular ve kararlar benim."),
         ("Future Camp: Kendi Eğitim Programımı Tasarladım", "Yapay zekâ · Claude, ChatGPT", "Veri, ERP ve yöneticilik becerilerini tek bir düzende, gerçek iş problemleri üzerinden nasıl öğrenirim?",
          "Yapay zekâ araçlarını bir ekip gibi yöneterek 10 kurslu bir öğrenme platformu tasarladım; sırayı, kontrolleri ve kurslar arası "
          "bağları ben belirledim. Görevleri gerçek programda yapıyorum, sistem açık dosyamı kontrol ediyor."),
@@ -83,9 +80,6 @@ EN = dict(
          "6.8% below budget: price held, volume did not. Built with AI assistance; the method and reading are mine."),
         ("Customer Value Analysis", "SQL Server", "Which customers bring in most of our revenue?",
          "A query joining three tables that ranks 32 customers by revenue and share. The top four bring in 55.4% of revenue."),
-        ("Production: Planning, Cockpit, Press Decision", "Python · forecasting · OEE · NPV", "Can we meet orders, what costs us capacity, should we buy a press?",
-         "Three linked projects: a 13-week demand forecast and linear-programming plan (extra cost −78%); machine-level OEE and downtime "
-         "causes; an 8-year investment memo: efficiency first, press in 2029. Built with AI; questions and decisions are mine."),
         ("Future Camp: I Designed My Own Training Program", "AI · Claude, ChatGPT", "How can I learn data, ERP and management skills in one structure, through real business problems?",
          "Managing AI tools like a team, I designed a 10-course learning platform; I set the order, the checks and the links between "
          "courses. I do each task in the real tool and the system checks my open file."),
@@ -106,25 +100,25 @@ EN = dict(
 CSS = """
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,sans-serif;color:#1d2433;font-size:8.6pt;line-height:1.3;width:210mm;padding:9mm 15mm 5mm}
-h1{font-family:'EB Garamond',serif;font-weight:600;font-size:27pt;color:#1C3F94;line-height:1}
-.unvan{margin-top:5px;font-size:10pt;font-weight:600;color:#1C3F94;letter-spacing:.02em}
-.ilet{margin-top:6px;color:#4a5468;font-size:9pt}
-.ilet b{color:#1d2433;font-weight:600}
-.ozet{margin-top:10px;padding-top:10px;border-top:2px solid #1C3F94}
-h2{font-family:'EB Garamond',serif;font-weight:600;font-size:14pt;color:#1C3F94;margin:7px 0 3px;padding-bottom:2px;border-bottom:1px solid #d5dbe8}
+body{font-family:Inter,sans-serif;color:#191e1e;font-size:8.9pt;line-height:1.34;width:210mm;padding:9mm 15mm 5mm}
+h1{font-family:Inter,sans-serif;font-weight:800;letter-spacing:-.04em;word-spacing:.07em;font-size:26pt;color:#191e1e;line-height:1}
+.unvan{margin-top:5px;font-size:10pt;font-weight:600;color:#a83519;letter-spacing:.02em}
+.ilet{margin-top:6px;color:#414946;font-size:9pt}
+.ilet b{color:#191e1e;font-weight:600}
+.ozet{margin-top:10px;padding-top:10px;border-top:2px solid #a83519}
+h2{font-family:Inter,sans-serif;font-weight:700;letter-spacing:-.035em;font-size:12pt;color:#a83519;margin:7px 0 3px;padding-bottom:2px;border-bottom:1px solid #c7c7bd}
 .satir{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .ad{font-weight:650}
-.tarih{color:#5a6478;font-size:8.8pt;white-space:nowrap}
-.yer{color:#4a5468}
+.tarih{color:#515954;font-size:8.8pt;white-space:nowrap}
+.yer{color:#414946}
 ul{margin:4px 0 0 14px}
 li{margin:1.5px 0}
-.proje{margin-top:4px}
-.proje .soru{font-family:'EB Garamond',serif;font-style:italic;font-size:10.5pt;color:#1C3F94}
-.not{color:#5a6478;font-size:8.6pt;margin-bottom:2px}
-.devam{margin-top:6px;color:#4a5468;font-size:8.8pt}
+.proje{margin-top:8px}
+.proje .soru{font-weight:550;font-size:8.9pt;color:#a83519}
+.not{color:#515954;font-size:8.6pt;margin-bottom:2px}
+.devam{margin-top:6px;color:#414946;font-size:8.8pt}
 .iki{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
-.k{color:#5a6478}
+.k{color:#515954}
 """
 
 

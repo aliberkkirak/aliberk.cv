@@ -1,118 +1,12 @@
-<!DOCTYPE html>
-<html lang="tr" data-lang="tr">
+<!doctype html>
+<html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>4. Pres Yatırım Kararı · Ali Berk Kırak</title>
-<meta name="description" content="Kurgusal Kırak Metal'in soğuk dövme hattı için yatırım komitesi notu: fason, yeni pres ya da önce verimlilik. Büyüme, pres fiyatı ve sermaye maliyetiyle değişen model.">
-<meta name="theme-color" content="#F3EFE6">
-<meta name="color-scheme" content="light">
-<link rel="canonical" href="https://aliberk.cv/yatirim-karari.html">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://aliberk.cv/yatirim-karari.html">
-<meta property="og:title" content="4. pres alınsın mı? · Ali Berk Kırak">
-<meta property="og:description" content="Yatırım komitesi notu: fason mu, yeni pres mi, önce verimlilik mi? 8 yıllık bugünkü değerle karşılaştırma.">
-<meta property="og:image" content="https://aliberk.cv/assets/proje/yatirim.png">
-<meta name="twitter:card" content="summary_large_image">
-<script>
-  (function () {
-    var d = document.documentElement, l;
-    var q = /[?&]lang=(tr|en)\b/.exec(location.search);
-    if (q) l = q[1];
-    else try { l = localStorage.getItem("lang"); } catch (e) {}
-    if (l !== "tr" && l !== "en") l = /^tr/i.test(navigator.language || "tr") ? "tr" : "en";
-    d.setAttribute("data-lang", l); d.lang = l;
-  })();
-</script>
-<link rel="preload" href="assets/fonts/EBGaramond-600-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/yatirim.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=index.html#projeler">
+<link rel="canonical" href="https://aliberk.cv/">
+<title>Ali Berk Kırak · Projeler</title>
 </head>
-<body>
-<div class="kagit">
-  <nav class="ust">
-    <a href="index.html#projeler">← <span data-l="tr">aliberk.cv / Projeler</span><span data-l="en">aliberk.cv / Projects</span></a>
-    <div class="dil" role="group" aria-label="Dil / Language"><button type="button" data-set="tr">TR</button><span>·</span><button type="button" data-set="en">EN</button></div>
-  </nav>
-
-  <header class="kunye">
-    <p class="kurum">KIRAK METAL SAN. A.Ş.</p>
-    <p class="belge"><span data-l="tr">Yatırım Komitesi Notu</span><span data-l="en">Investment Committee Memo</span> <span class="no">No. 2026/14</span></p>
-    <dl class="alanlar">
-      <div><dt data-l="tr">Kime</dt><dt data-l="en">To</dt><dd><span data-l="tr">Yönetim Kurulu</span><span data-l="en">Board of Directors</span></dd></div>
-      <div><dt data-l="tr">Hazırlayan</dt><dt data-l="en">From</dt><dd>Ali Berk Kırak</dd></div>
-      <div><dt data-l="tr">Tarih</dt><dt data-l="en">Date</dt><dd><span data-l="tr">13 Aralık 2026</span><span data-l="en">13 December 2026</span></dd></div>
-      <div><dt data-l="tr">Konu</dt><dt data-l="en">Subject</dt><dd><span data-l="tr">H1 soğuk dövme hattına kapasite</span><span data-l="en">Capacity for the H1 cold forging line</span></dd></div>
-    </dl>
-  </header>
-
-  <div class="duzen">
-    <article class="ana">
-      <h1><span data-l="tr">4. pres alınsın mı?</span><span data-l="en">Should we buy a fourth press?</span></h1>
-      <p class="giris"><span data-l="tr">Soğuk dövme hattı 2026'yı kapasitesinin %98'iyle kapatıyor ve talep son iki yılda saat bazında yılda %12 büyüdü. Hiçbir şey yapılmazsa fazla iş fasona gidecek, fasoncu da dolunca satış kaçacak. Bu not dört yolu 2027–2034 arasındaki vergi sonrası toplam maliyetin bugünkü değeriyle karşılaştırıyor.</span><span data-l="en">The cold forging line closes 2026 at 98% of capacity, and demand has grown 12% a year in machine hours over the last two years. If nothing is done, the excess goes to subcontractors, and once they are full, sales are lost. This memo compares four paths by the present value of their after-tax cost over 2027–2034.</span></p>
-
-      <section class="oneri" aria-live="polite">
-        <p class="bolum-etk"><span data-l="tr">Öneri</span><span data-l="en">Recommendation</span></p>
-        <p class="oneri-b" id="oneriB"></p>
-        <p class="oneri-m" id="oneriM"></p>
-      </section>
-
-      <section class="bolum">
-        <h2><span class="sira">1</span><span data-l="tr">Dört yolun karşılaştırması</span><span data-l="en">The four paths compared</span></h2>
-        <div class="tablo-kap"><table class="matris" id="matris"></table></div>
-        <p class="dipnot"><span data-l="tr">Maliyet = fason primi + kaçan satışın katkı payı + pres ve bakım − vergi kalkanı, 2027–2034, bugünkü değer. Bir satıra tıklayınca aşağıdaki grafik o yolu gösterir.</span><span data-l="en">Cost = subcontracting premium + contribution margin of lost sales + press and maintenance − tax shield, 2027–2034, present value. Click a row to show that path in the chart below.</span></p>
-      </section>
-
-      <section class="bolum">
-        <h2><span class="sira">2</span><span id="grafikB"></span></h2>
-        <div id="grafik" class="grafik"></div>
-        <p class="lejant"><i class="l-ic"></i><span data-l="tr">kendi hattımızda</span><span data-l="en">made in-house</span> <i class="l-fa"></i><span data-l="tr">fasona giden</span><span data-l="en">subcontracted</span> <i class="l-ka"></i><span data-l="tr">kaçan satış</span><span data-l="en">lost sales</span> <i class="l-ka2"></i><span data-l="tr">kapasite</span><span data-l="en">capacity</span> · <span data-l="tr">efektif makine saati, yıllık</span><span data-l="en">effective machine hours a year</span></p>
-      </section>
-
-      <section class="bolum">
-        <h2><span class="sira">3</span><span data-l="tr">Karar hangi büyümede değişiyor</span><span data-l="en">At what growth the decision flips</span></h2>
-        <p class="bolum-alt"><span data-l="tr">Her yolun maliyeti hiç almamaya göre. Çizgi sıfırın altına indiği an o yol kazandırmaya başlıyor; dikey çizgi bu notun varsayımı.</span><span data-l="en">Each path's cost relative to never buying. Once a line drops below zero, that path starts paying off; the vertical line is this memo's assumption.</span></p>
-        <div id="kesisim" class="grafik"></div>
-      </section>
-
-      <section class="bolum">
-        <h2><span class="sira">4</span><span data-l="tr">Kararı ne değiştirir</span><span data-l="en">What would change the decision</span></h2>
-        <ol class="esik" id="esik"></ol>
-      </section>
-
-      <section class="bolum yontem">
-        <h2><span class="sira">5</span><span data-l="tr">Yöntem ve kaynaklar</span><span data-l="en">Method and sources</span></h2>
-        <ol>
-          <li><span data-l="tr">Talep: soğuk dövme ürünlerinin satış adedi × çevrim süresi. 2024'te 6.501, 2025'te 7.046, 2026'da 8.165 saat (Ocak–Ekim, 2025'in yıl sonu oranıyla tamamlandı).</span><span data-l="en">Demand: units sold × cycle time: 6,501 hours in 2024, 7,046 in 2025 and 8,165 in 2026 (January–October, completed with 2025's year-end ratio).</span></li>
-          <li><span data-l="tr">Kapasite: pres başına 2 vardiya × 250 gün × 480 dk × (1 − %7 planlı duruş) × OEE %75 = yılda 2.790 saat. Yük %92'yi aşınca fazlası fasona gider; bu eşik ve fasonun saat başı ek maliyeti (400 ₺) Üretim Planlama projesindeki doğrusal programdan ayarlandı.</span><span data-l="en">Capacity: per press 2 shifts × 250 days × 480 min × (1 − 7% planned stops) × 75% OEE = 2,790 hours a year. Above 92% load the excess is subcontracted; this threshold and the premium (₺400 an hour) were calibrated on the linear program of the Production Planning project.</span></li>
-          <li><span data-l="tr">Fasoncu yılda en çok 2.080 saat alabiliyor; fazlası kaçan satış, saat başına katkı payı 771 ₺ (net satış − birim maliyet, 2026).</span><span data-l="en">The subcontractor takes at most 2,080 hours a year; beyond that, sales are lost at a contribution margin of ₺771 an hour (net sales − unit cost, 2026).</span></li>
-          <li><span data-l="tr">Enflasyon %25, vergi %25, amortisman 10 yıl, bakım alış fiyatının %3'ü; pres 2034 sonunda piyasa değeriyle satılmış sayılır (15 yıllık ekonomik ömür). WACC Finans kursundaki Kırak hesabı (%33,9).</span><span data-l="en">Inflation 25%, tax 25%, depreciation 10 years, maintenance 3% of the price; the press is assumed sold at market value at the end of 2034 (15-year economic life). WACC from Kırak's Finance course calculation (33.9%).</span></li>
-          <li><span data-l="tr">Verimlilik yolu: P2 presinde SMED ve OEE %75 → %78, 450 bin ₺ (Üretim Kokpiti'ndeki İE-26-118).</span><span data-l="en">Efficiency path: SMED on press P2 and OEE 75% → 78% for ₺450k (work order İE-26-118 in the Production Cockpit).</span></li>
-        </ol>
-        <p class="kim"><span data-l="tr">Kırak Metal kurgusal bir imalat şirketi; veri eğitim için üretildi, pres fiyatı ve verimlilik maliyeti varsayım. Model yapay zekâ desteğiyle kuruldu; soru, seçenekler ve karar yorumu benim.</span><span data-l="en">Kırak Metal is a fictional manufacturer; the data was generated for training, and the press price and efficiency cost are assumptions. Built with AI assistance; the question, the options and the reading of the decision are mine.</span> <a href="https://github.com/aliberkkirak/kirak-yatirim-karari" target="_blank" rel="noopener"><span data-l="tr">Kod ve veri: GitHub</span><span data-l="en">Code and data: GitHub</span> ↗</a></p>
-      </section>
-    </article>
-
-    <aside class="kenar" aria-label="Varsayımlar / Assumptions">
-      <div class="kenar-ic">
-        <p class="bolum-etk"><span data-l="tr">Varsayımlar</span><span data-l="en">Assumptions</span></p>
-        <p class="kenar-not"><span data-l="tr">Değiştirin; not baştan sona yeniden hesaplanır.</span><span data-l="en">Change them; the whole memo recalculates.</span></p>
-        <label class="ayar"><span class="ayar-ust"><span data-l="tr">Yıllık talep büyümesi</span><span data-l="en">Annual demand growth</span><output id="buyumeD"></output></span>
-          <input type="range" id="buyume" min="0" max="20" step="1" value="12">
-          <span class="ayar-alt"><span data-l="tr">2024–2026 ortalaması %12</span><span data-l="en">2024–2026 average 12%</span></span></label>
-        <label class="ayar"><span class="ayar-ust"><span data-l="tr">Pres fiyatı, kurulu</span><span data-l="en">Press price, installed</span><output id="fiyatD"></output></span>
-          <input type="range" id="fiyat" min="4" max="12" step="0.5" value="7">
-          <span class="ayar-alt"><span data-l="tr">Ocak 2027 teklifi varsayımı</span><span data-l="en">January 2027 quote, assumed</span></span></label>
-        <label class="ayar"><span class="ayar-ust"><span data-l="tr">Sermaye maliyeti (WACC)</span><span data-l="en">Cost of capital (WACC)</span><output id="waccD"></output></span>
-          <input type="range" id="wacc" min="25" max="45" step="1" value="34">
-          <span class="ayar-alt"><span data-l="tr">Kırak hesabı %33,9</span><span data-l="en">Kırak estimate 33.9%</span></span></label>
-        <button type="button" class="sifirla" id="sifirla"><span data-l="tr">Notun varsayımlarına dön</span><span data-l="en">Back to the memo's assumptions</span></button>
-      </div>
-    </aside>
-  </div>
-</div>
-<script src="assets/yatirim-veri.js"></script>
-<script src="assets/yatirim.js"></script>
-</body>
+<body><a href="index.html#projeler">Projelere dön / View projects</a></body>
 </html>
