@@ -4,7 +4,7 @@
 *{box-sizing:border-box}
 html{scroll-padding-top:calc(var(--bar) + 15px)}
 body{margin:0;font:450 16px/1.58 Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);letter-spacing:-.018em}
-[data-lang=tr] [data-l=en],[data-lang=en] [data-l=tr],.menu-ac,.s-nokta,.p-govde>h3{display:none!important}
+[data-lang=tr] [data-l=en],[data-lang=en] [data-l=tr],.menu-ac,.s-nokta{display:none!important}
 ::selection{color:var(--ink);background:#ffbd9f}
 button,a,summary{color:inherit;cursor:pointer;text-decoration:none;transition:color .2s,background-color .2s}
 button{background:none;border:0;font:inherit;padding:0;letter-spacing:inherit}
@@ -50,36 +50,36 @@ h1 span,sup,.sira{color:var(--red)}
 .altyazi b{color:var(--spot);font-size:18px}
 /* Proje dizini */
 .folyo,.bolum .wrap,.iletisim-ic{border-top:1px solid var(--ink);padding:54px 0 76px}
-.folyo,.is,.iletisim-ic{display:grid;grid-template-columns:30% minmax(0,1fr);column-gap:7%;align-items:start}
-.proje-bas{position:sticky;top:calc(var(--bar) + 30px)}
+.is,.iletisim-ic{display:grid;grid-template-columns:30% minmax(0,1fr);column-gap:7%;align-items:start}
+.proje-bas{display:grid;grid-template-columns:28% 1fr auto;align-items:start;gap:4%;margin-bottom:42px}
 h2{font-size:clamp(42px,4.15vw,64px);font-weight:680;letter-spacing:-.071em;line-height:1.05;margin-left:-.045em}
 sup{font:600 .32em var(--mono);vertical-align:top;display:inline-block;margin:.28em 0 0 .6em;letter-spacing:-.02em;color:var(--spot)}
-.proje-bas p,.iletisim p{margin:21px 0 12px;font-size:17px;max-width:355px}
+.iletisim p{margin:21px 0 12px;font-size:17px;max-width:355px}
+.proje-bas p{max-width:68ch;font-size:17px}
 .proje-bas .mail{font-size:15px}
-.dosya{border-bottom:1px solid var(--line)}
-summary{display:grid;align-items:center;grid-template-columns:34px minmax(0,1fr) auto 25px;gap:16px;padding:22px 0;list-style:none}
-summary::-webkit-details-marker{display:none}
-.dosya:first-child summary{padding-top:10px}
+.dizin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 4%;align-items:start}
+.proje{border-top:1px solid var(--line);min-width:0}
+.proje-adi{display:flex;gap:14px;align-items:center;padding:21px 0}
+.proje-adi h3{font-size:clamp(21px,1.85vw,28px)}
 .sira{color:var(--spot);font-size:15px}
-.baslik,h3,.is-sol strong{font-size:clamp(22px,1.95vw,30px);font-weight:640;letter-spacing:-.05em;line-height:1.2}
-.teknik{color:var(--sub)}
-.arti{display:grid;place-items:center;width:22px;height:22px;position:relative;justify-self:end}
-.arti:before,.arti:after{content:'';height:2px;width:18px;background:currentColor;position:absolute}
-.arti:after{transform:rotate(90deg);transition:transform .2s}
-[open]>summary .arti{color:var(--red)}
-[open]>summary .arti:after{transform:rotate(0)}
-.proje{padding:5px 0 36px}
+.teknik{margin-left:auto;color:var(--sub);white-space:nowrap}
+.genis{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4%;align-items:start}
+.genis .proje-adi{grid-column:1/-1}
+.genis .p-govde{padding-top:0}
 .shot{position:relative;display:block;width:100%;cursor:zoom-in;border:1px solid var(--line)}
 .zoom{position:absolute;bottom:10px;right:10px;padding:10px;border-radius:3px}
-.p-govde{padding-top:22px;max-width:74ch}
+.p-govde{padding-top:16px;max-width:74ch}
 .p-govde p,.p-govde li,.is-hikaye{margin-top:10px}
 .p-govde ul:not(.araclar){list-style:disc;padding-left:20px}
-.p-govde .soru{font-size:1.25em;line-height:1.4;font-weight:620;letter-spacing:-.035em;margin:0}
+.p-govde .soru{font-size:1.1em;line-height:1.4;font-weight:550;letter-spacing:-.035em;margin:0}
 .araclar{display:flex;flex-wrap:wrap;color:var(--sub);margin-top:10px;gap:0 15px}
 .araclar li:before{content:'/ ';color:var(--spot)}
 .p-baglanti{margin-top:23px}
+.p-govde .kod{margin-top:14px;font-size:15px}
 .kod svg{fill:currentColor;stroke:none}
-.devam summary{display:flex;gap:10px;color:var(--spot);font-weight:600;padding:17px 0 0}
+.devam summary{display:flex;gap:10px;color:var(--spot);font-weight:600;width:fit-content;font-size:15px;min-height:44px;align-items:center;list-style:none}
+.devam summary::-webkit-details-marker{display:none}
+.devam summary:hover{color:var(--ink)}
 .devam summary:after{content:'+'}
 .devam[open] summary:after{content:'−'}
 .devam h4{margin:22px 0 8px}
@@ -129,7 +129,7 @@ dt,strong{font-weight:630}
 }
 @media(prefers-reduced-motion:no-preference){
  html{scroll-behavior:smooth}
- .dosya[open] article{animation:appear .25s ease-out}
+ .devam[open] > :not(summary){animation:appear .25s ease-out}
  @keyframes appear{from{opacity:0;transform:translateY(5px)}}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.cizim:hover img{transform:none}}
@@ -138,7 +138,7 @@ dt,strong{font-weight:630}
  .hero{grid-template-columns:47% 53%}
  .hero-btn,.p-baglanti{gap:16px;font-size:14px}
  .altyazi{font-size:12px;margin-inline:3%}
- .yetkin,.folyo,.is,.iletisim-ic{column-gap:4%}
+ .yetkin,.is,.iletisim-ic{column-gap:4%}
  .btn{padding:14px 16px}
  .is-sol time{font-size:12px}
 }
@@ -152,8 +152,13 @@ dt,strong{font-weight:630}
  .hero-btn{gap:14px;font-size:13px}
  .hero-btn .btn{padding:13px}
  .altyazi{gap:6px;font-size:11px}
- .folyo{grid-template-columns:31% minmax(0,1fr)}
- summary{gap:9px;grid-template-columns:26px minmax(0,1fr) auto 22px}
+  .proje-bas{grid-template-columns:1fr auto;gap:12px}
+ .proje-bas p{grid-row:2;grid-column:1/-1}
+ .proje-adi{gap:9px}
+ .teknik{font-size:11px}
+ .dizin{grid-template-columns:minmax(0,1fr);gap:25px}
+ .genis{display:block}
+ .genis .p-govde{padding-top:16px}
  .yetkin{grid-template-columns:1fr 1fr;gap:32px}
  .alanlar div{grid-template-columns:1fr;gap:4px}
 }
@@ -167,7 +172,7 @@ dt,strong{font-weight:630}
  .acik .menu-ac span:first-child{transform:translateY(4px) rotate(45deg)}
  .acik .menu-ac span+span{transform:translateY(-4px) rotate(-45deg)}
  .lang{margin-left:auto}
- .hero,.folyo,.is,.yetkin,.iki-sutun,.iletisim-ic{grid-template-columns:minmax(0,1fr);row-gap:32px}
+ .hero,.is,.yetkin,.iki-sutun,.iletisim-ic{grid-template-columns:minmax(0,1fr);row-gap:32px}
  .hero{padding:36px 0 34px;row-gap:27px}
  .durum{font-size:12px;gap:7px}
  .durum svg:not(.imza){width:17px;height:17px}
@@ -177,12 +182,10 @@ dt,strong{font-weight:630}
  .fabrika{max-width:470px;margin:auto;width:100%}
  .altyazi{margin:7px 0 0;font-size:12px}
  .folyo,.bolum .wrap,.iletisim-ic{padding:36px 0 44px}
- .proje-bas{position:static}
- .proje-bas p,.iletisim p{margin:14px 0 5px;max-width:48ch}
- .folyo{gap:14px}
- .dosya:first-child{border-top:1px solid var(--line)}
- .dosya:first-child summary,summary{padding:18px 0}
- .baslik{font-size:20px}
+ .proje-bas{margin-bottom:25px;gap:4px}
+ .proje-adi{padding:16px 0}
+ .proje-adi h3{font-size:19px}
+ .iletisim p{margin:14px 0 5px;max-width:48ch}
  .teknik{font-size:11px}
  .sira{font-size:13px}
  .zoom{padding:7px;bottom:6px;right:6px}
@@ -198,15 +201,11 @@ dt,strong{font-weight:630}
  .hero-btn{font-size:13px;gap:12px}
  .hero-btn .btn{padding:12px 10px}
  .altyazi{font-size:10px}
- .baslik{font-size:18px}
- .teknik{display:none}
- summary{grid-template-columns:23px minmax(0,1fr) 22px}
 }
 @media print{
  body{color:black;background:white;font-size:11pt}
  .top,.hero-btn,.i-btn,.lb,.toast,.zoom,.shot,.foot,.p-baglanti{display:none!important}
- .hero,.folyo,.is,.yetkin,.iki-sutun,.bolum .wrap,.iletisim-ic{display:block;padding:14px 0}
- .proje-bas{position:static}
+ .hero,.is,.yetkin,.iki-sutun,.bolum .wrap,.iletisim-ic{display:block;padding:14px 0}
  details::details-content{content-visibility:visible}
  details,.is,.y-kutu,.zaman li{break-inside:avoid}
  h1{font-size:48pt}h2{font-size:23pt}h3{font-size:15pt}

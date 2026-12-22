@@ -132,20 +132,5 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") menuKoy(false); });
 
 
-  // Proje başlığı kendi adresiyle paylaşılabilir.
-  function adres(){
-    if(!/^#p-[1-5]$/.test(location.hash))return;
-    const file=document.getElementById(location.hash.slice(1));
-    if(file){file.open=true;file.scrollIntoView({block:'start'})}
-  }
-  window.addEventListener("hashchange",adres);
-  adres();
-  $$(".dosya").forEach(function(f){
-    f.addEventListener("toggle",function(){
-      if(!f.open)return;
-      $$(".dosya[open]").forEach(function(other){if(other!==f)other.open=false});
-      if(document.activeElement===f.querySelector("summary") && f.getBoundingClientRect().top<ust.offsetHeight)f.scrollIntoView({block:'start'});
-    });
-  });
   $("#yil").textContent = new Date().getFullYear();
 })();
