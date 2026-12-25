@@ -127,9 +127,30 @@ dt,strong{font-weight:630}
 .lb::backdrop{background:var(--ink)}
 .lb-top,.lb-nav{display:flex;align-items:center;justify-content:space-between;gap:15px}
 .lb button{padding:12px;background:#323838}
+.lb-sahne{min-width:0;min-height:0}
+.lb-sahne>span:not(.rapor-ekran){display:contents}
 .lb-sahne img{height:100%;object-fit:contain}
 .lb-alt,.lb-ipucu{text-align:center}
 .lb-ipucu{font-size:12px;max-width:30ch}
+/* Kırak Metal · Power BI rapor alanı, ekran görüntüsünde 1320 × 721 */
+.rapor-bilgi{color:var(--sub);font:13px/1.5 var(--mono);margin-bottom:16px}
+.rapor .araclar{margin:8px 0;font-size:14px}
+.rapor .zoom{bottom:auto;top:50%;transform:translateY(-50%);right:auto;left:0;background:var(--ink);color:white;padding:5px;font-size:12px}
+.rapor-ekran{display:block;position:relative;overflow:hidden;aspect-ratio:1320/721}
+.rapor-ekran img{position:absolute;width:calc(100% * 1917 / 1320);height:auto;left:calc(-100% * 277 / 1320);top:calc(-100% * 225 / 721)}
+.lb-sahne.rapor-acik{container-type:size;display:grid;place-items:center}
+.rapor-acik .rapor-ekran{width:min(100cqw,calc(100cqh * 1320 / 721))}
+.rapor-menu{display:flex;gap:0 5%;flex-wrap:wrap;align-items:baseline;border-bottom:1px solid var(--line)}
+.rapor-menu button{font-weight:550;font-size:14px;min-height:46px;border-bottom:3px solid transparent;color:var(--sub)}
+.rapor-menu button[aria-pressed=true]{color:var(--spot);border-color:var(--red)}
+.rapor-menu button:hover{color:var(--spot)}
+@media(max-width:500px){
+ .rapor-menu{gap:0 8px;justify-content:space-between}
+ .rapor-menu button{font-size:clamp(12px,3.45vw,14px)}
+ .rapor .zoom{padding:3px;font-size:10px}
+ .rapor-bilgi{font-size:12px;margin-bottom:10px}
+}
+@media print{.rapor-galeri{display:none}}
 @media(pointer:fine){.lb-ipucu{display:none}.lb-nav{justify-content:center}}
 @media(hover:hover){
  .menu a:hover,.mail:hover,.kod:hover,.lang button:hover,summary:hover,.cizim:hover .altyazi,.marka:hover{color:var(--spot)}

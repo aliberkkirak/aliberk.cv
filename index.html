@@ -38,7 +38,7 @@
 </script>
 <link rel="preload" href="assets/fonts/Inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/atolye.css?v=3">
+<link rel="stylesheet" href="assets/atolye.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,6 +63,15 @@
     ]
   },
   "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Kırak Metal Satış ve Kârlılık Raporu",
+      "url": "https://aliberk.cv/#kirak-metal",
+      "author": {
+        "@id": "https://aliberk.cv/#ali-berk-kirak"
+      },
+      "description": "Kurgusal Kırak Metal şirketinin 6.316 siparişini, satış hedeflerini, bölge, ürün ve müşteri bazında performansını inceleyen dört sayfalık Power BI raporu."
+    },
     {
       "@type": "CreativeWork",
       "name": "Satış Performans Paneli",
@@ -152,18 +161,63 @@
   </section>
   <section class="wrap folyo" id="projeler" aria-labelledby="h-proje">
     <div class="proje-bas">
-      <h2 id="h-proje"><span data-l="tr">Projeler</span><span data-l="en">Projects</span><sup>05</sup></h2>
-      <p><span data-l="tr">Ciro artarken sipariş sayısı neden düşüyor? Hangi ürünler daha çok iade ediliyor? İlk dört projede kurgusal bir şirket olan Kırak Metal’in verilerini inceledim. Beşincisinde kendi eğitim platformumu nasıl kurduğumu anlattım.</span><span data-l="en">Kırak Metal is a fictional manufacturer I created to study business decisions. The first four projects explore its sales, returns, customers and budget. The fifth is my own learning platform.</span></p>
+      <h2 id="h-proje"><span data-l="tr">Projeler</span><span data-l="en">Projects</span><sup>06</sup></h2>
+      <p><span data-l="tr">Kurgusal bir üretici olan Kırak Metal’in örnek verileriyle satış, iade, müşteri ve bütçe üzerine beş proje hazırladım. Altıncı proje, kendi eğitim platformum Future Camp.</span><span data-l="en">I used sample data from Kırak Metal, a fictional manufacturer, for five projects on sales, returns, customers and budgeting. The sixth is Future Camp, my own learning platform.</span></p>
       <a class="mail" href="https://github.com/aliberkkirak" rel="noopener" target="_blank">GitHub ↗</a>
     </div>
     <div class="dizin">
-      <article class="dosya proje" id="p-1" aria-labelledby="ad-1">
+      <article class="dosya proje genis rapor" id="kirak-metal" aria-labelledby="ad-kirak">
         <header class="proje-adi">
           <span class="sira" aria-hidden="true">01</span>
+          <h3 id="ad-kirak"><span data-l="tr">Kırak Metal Satış ve Kârlılık Raporu</span><span data-l="en">Kırak Metal Sales and Profitability Report</span></h3>
+          <span class="teknik">Power BI</span>
+        </header>
+        <div class="rapor-galeri">
+          <button class="shot" type="button" id="rapor-gorsel" aria-label="Büyüt">
+            <span class="rapor-ekran"><img src="assets/proje/kirak-genel.png" alt="Kırak Metal satış raporu · Genel bakış" width="1917" height="1017" loading="lazy"></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </button>
+          <div class="rapor-menu" role="group" aria-labelledby="ad-kirak">
+            <button type="button" data-src="assets/proje/kirak-genel.png" aria-controls="rapor-genel" aria-pressed="true"><span data-l="tr">Genel bakış</span><span data-l="en">Overview</span></button>
+            <button type="button" data-src="assets/proje/kirak-harita.png" aria-controls="rapor-harita" aria-pressed="false"><span data-l="tr">Harita</span><span data-l="en">Map</span></button>
+            <button type="button" data-src="assets/proje/kirak-urun.png" aria-controls="rapor-urun" aria-pressed="false"><span data-l="tr">Ürünler</span><span data-l="en">Products</span></button>
+            <button type="button" data-src="assets/proje/kirak-musteri.png" aria-controls="rapor-musteri" aria-pressed="false"><span data-l="tr">Müşteriler</span><span data-l="en">Customers</span></button>
+          </div>
+        </div>
+        <div class="p-govde">
+          <div class="rapor-bilgi"><span data-l="tr">Kurgusal veri · Ocak 2024 – 20 Ekim 2026</span><span data-l="en">Sample data · Jan 2024 – 20 Oct 2026</span></div>
+          <div aria-live="polite" aria-atomic="true">
+            <div id="rapor-genel">
+              <p class="soru"><span data-l="tr">Sipariş sayısı hedefin altında kalırken ciro hedefi nasıl aşıldı?</span><span data-l="en">How did revenue beat its target when orders fell short?</span></p>
+              <p><span data-l="tr">Eylül 2026’da 228 sipariş hedeflenirken 218 sipariş alındı. İki ayı karşılaştırınca sipariş başına cironun ağustosta 49,5 bin TL’den eylülde 54,2 bin TL’ye yükseldiğini gördüm. Böylece ciro 11,27 milyon TL’lik hedefi aşarak 11,82 milyon TL’ye ulaştı.</span><span data-l="en">In September 2026, orders came in at 218 against a target of 228. Average order value rose from TRY 49,500 in August to TRY 54,200 in September, bringing revenue to TRY 11.82 million against a target of TRY 11.27 million.</span></p>
+            </div>
+            <div id="rapor-harita" hidden>
+              <p class="soru"><span data-l="tr">İstanbul’un ardından en çok ciro hangi şehirden geldi?</span><span data-l="en">Which city ranked second after Istanbul by revenue?</span></p>
+              <p><span data-l="tr">İstanbul 27,3 milyon TL ile ilk sırada. Onu 23,4 milyon TL ile Bulgaristan’ın Filibe (Plovdiv) şehri izliyor. Yurt içi satışları ve ihracatı şehir bazında karşılaştırmak için haritaya yıl ve pazar filtreleri ekledim.</span><span data-l="en">Plovdiv, Bulgaria, came second with TRY 23.4 million, behind Istanbul at TRY 27.3 million. I mapped sales by city and added filters to compare domestic and export markets by year.</span></p>
+            </div>
+            <div id="rapor-urun" hidden>
+              <p class="soru"><span data-l="tr">Ciroda ilk iki sıradaki ürünün kâr marjları birbirine yakın mı?</span><span data-l="en">Do the two products with the highest revenue have similar profit margins?</span></p>
+              <p><span data-l="tr">Motor Bağlantı Kiti K1’in 53,48 milyon TL cirosundan 22,45 milyon TL kâr kaldı. Kârı ciroya böldüğümde bu ürünün marjı yaklaşık %42, ikinci sıradaki Filtre Gövdesi DN150’nin marjı ise %34 çıktı.</span><span data-l="en">Motor Mount Kit K1 generated TRY 22.45 million in profit on TRY 53.48 million in revenue. Dividing profit by revenue gave me a margin of about 42%, compared with 34% for the runner-up, Filter Housing DN150.</span></p>
+            </div>
+            <div id="rapor-musteri" hidden>
+              <p class="soru"><span data-l="tr">En büyük müşterinin toplam cirodaki payı ne kadar?</span><span data-l="en">How much revenue came from the largest customer?</span></p>
+              <p><span data-l="tr">1.285 aktif müşteriyi ciroya göre sıralayıp ilk 100’ünü sipariş sayısı ve kârıyla birlikte gösterdim. İlk sıradaki müşteri 350 siparişle 17,95 milyon TL ciro sağladı. Bu, toplam cironun yaklaşık %5,6’sı.</span><span data-l="en">I ranked 1,285 active customers by revenue and showed orders and profit for the top 100. The largest customer placed 350 orders worth TRY 17.95 million, about 5.6% of total revenue.</span></p>
+            </div>
+          </div>
+          <ul class="araclar"><li>DAX</li><li><span data-l="tr">Hedef takibi</span><span data-l="en">Target tracking</span></li><li><span data-l="tr">Müşteri segmentasyonu</span><span data-l="en">Customer segmentation</span></li></ul>
+          <details class="devam">
+            <summary><span data-l="tr">Proje detayları</span><span data-l="en">Project details</span></summary>
+            <p><span data-l="tr">Power BI’da 6.316 siparişi dört sayfada inceledim. Haftalık ciro eğilimini hesaplarken son hafta henüz bitmediği için o haftayı dışarıda bıraktım. Aylık hedefleri DAX ile bir önceki ayın sonuçlarının %10 üzerinde belirledim. Eylülde kâr da 4,45 milyon TL’lik hedefi aşarak 4,67 milyon TL’ye ulaştı.</span><span data-l="en">I built a four-page Power BI report covering 6,316 orders. I excluded the incomplete final week from the weekly revenue trend and used DAX to set monthly targets 10% above the previous month’s results. September profit also beat its target, reaching TRY 4.67 million against TRY 4.45 million.</span></p>
+          </details>
+        </div>
+      </article>
+      <article class="dosya proje" id="p-1" aria-labelledby="ad-1">
+        <header class="proje-adi">
+          <span class="sira" aria-hidden="true">02</span>
           <h3 id="ad-1"><span data-l="tr">Satış Performans Paneli</span><span data-l="en">Sales Performance Dashboard</span></h3>
           <span class="teknik">Power BI</span>
         </header>
-        <button class="shot" type="button" data-i="0" aria-label="Büyüt">
+        <button class="shot" type="button" aria-label="Büyüt">
             <img src="assets/proje/pbi-satis-gercek.png" alt="Power BI Desktop'ta kurduğum satış performans paneli" width="1917" height="1023" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
@@ -179,11 +233,11 @@
       </article>
       <article class="dosya proje" id="p-2" aria-labelledby="ad-2">
         <header class="proje-adi">
-          <span class="sira" aria-hidden="true">02</span>
+          <span class="sira" aria-hidden="true">03</span>
           <h3 id="ad-2"><span data-l="tr">İade Analizi</span><span data-l="en">Returns Analysis</span></h3>
           <span class="teknik">Power BI</span>
         </header>
-        <button class="shot" type="button" data-i="1" aria-label="Büyüt">
+        <button class="shot" type="button" aria-label="Büyüt">
             <img src="assets/proje/pbi-iade-gercek.png" alt="Power BI Desktop'ta iade analizi paneli" width="1917" height="1016" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
@@ -199,11 +253,11 @@
       </article>
       <article class="dosya proje" id="p-3" aria-labelledby="ad-3">
         <header class="proje-adi">
-          <span class="sira" aria-hidden="true">03</span>
+          <span class="sira" aria-hidden="true">04</span>
           <h3 id="ad-3"><span data-l="tr">Müşteri Değer Analizi</span><span data-l="en">Customer Value Analysis</span></h3>
           <span class="teknik">SQL</span>
         </header>
-        <button class="shot" type="button" data-i="2" aria-label="Büyüt">
+        <button class="shot" type="button" aria-label="Büyüt">
             <img src="assets/proje/sql-musteri-gercek.png" alt="SSMS'te yazdığım müşteri ciro sorgusu ve 32 satırlık sonucu" width="1917" height="1020" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
@@ -219,11 +273,11 @@
       </article>
       <article class="dosya proje" id="p-4" aria-labelledby="ad-4">
         <header class="proje-adi">
-          <span class="sira" aria-hidden="true">04</span>
+          <span class="sira" aria-hidden="true">05</span>
           <h3 id="ad-4"><span data-l="tr">Bütçe ve Gerçekleşen</span><span data-l="en">Budget vs Actual</span></h3>
           <span class="teknik">Excel</span>
         </header>
-        <button class="shot" type="button" data-i="3" aria-label="Büyüt">
+        <button class="shot" type="button" aria-label="Büyüt">
             <img src="assets/proje/excel-butce-gercek.png" alt="Excel'de bütçe ve gerçekleşen panosu" width="1920" height="1020" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
@@ -239,11 +293,11 @@
       </article>
       <article class="dosya proje genis" id="p-5" aria-labelledby="ad-5">
         <header class="proje-adi">
-          <span class="sira" aria-hidden="true">05</span>
+          <span class="sira" aria-hidden="true">06</span>
           <h3 id="ad-5"><span data-l="tr">Future Camp: Kendi Eğitim Programımı Tasarladım</span><span data-l="en">Future Camp: I Designed My Own Training Program</span></h3>
           <span class="teknik">Obsidian</span>
         </header>
-        <button class="shot" type="button" data-i="4" aria-label="Büyüt">
+        <button class="shot" type="button" aria-label="Büyüt">
             <img src="assets/proje/ai-hoca.png" alt="Yapay zekâyla kurulan eğitim sisteminin nasıl çalıştığını gösteren şema" width="1920" height="1080" loading="lazy">
             <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
           </button>
@@ -412,7 +466,7 @@
     <span class="lb-say"></span>
     <button type="button" class="lb-x" aria-label="Kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
-  <div class="lb-sahne"><img alt=""></div>
+  <div class="lb-sahne"><span><img alt=""></span></div>
   <p class="lb-alt"></p>
   <div class="lb-nav">
     <button type="button" class="lb-onceki" aria-label="Önceki"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
@@ -422,6 +476,6 @@
 </dialog>
 
 <div class="toast" role="status" aria-live="polite"></div>
-<script src="assets/atolye.js?v=2" defer></script>
+<script src="assets/atolye.js?v=3" defer></script>
 </body>
 </html>

@@ -41,7 +41,8 @@
       $(".lb-onceki").setAttribute("aria-label",en?"Previous":"Önceki");
       $(".lb-sonraki").setAttribute("aria-label",en?"Next":"Sonraki");
       $$(".shot").forEach(function(btn){
-        const t=btn.closest(".proje").querySelector("h3 [data-l="+l+"]").textContent;
+        const t=baslik(btn);
+        if (btn.closest(".rapor")) $("img",btn).alt=t;
         btn.setAttribute("aria-label",(en?"Enlarge ":"Büyüt · ")+t)
       });
       butonlar.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.set === l)); });
@@ -79,21 +80,53 @@
 
   /* Tam ekran görsel */
   var lb = $("#lb"), lbImg = $(".lb-sahne img"), lbAlt = $(".lb-alt"), lbSay = $(".lb-say");
-  var resimler = $$(".shot img"), basliklar = $$(".proje h3"), simdiki = 0;
+  function baslik(btn) {
+    var proje = btn.closest(".proje"), secici = "[data-l=" + dil() + "]";
+    var ad = $("h3 " + secici, proje).textContent;
+    var sayfa = $(".rapor-menu [aria-pressed=true] " + secici, proje);
+    return sayfa ? ad + " · " + sayfa.textContent : ad;
+  }
+
+  var sayfalar = $$(".rapor-menu button"), rapor = $("#rapor-gorsel");
+  function sayfaSec(secim) {
+    sayfalar.forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b === secim));
+      var hedef = b.getAttribute("aria-controls");
+      document.getElementById(hedef).hidden = b !== secim;
+    });
+    var img = $("img", rapor);
+    img.src = secim.dataset.src;
+    img.alt = baslik(rapor);
+    rapor.setAttribute("aria-label", (dil() === "en" ? "Enlarge " : "Büyüt · ") + img.alt);
+  }
+  sayfalar.forEach(function (b) {
+    b.addEventListener("click", function () { sayfaSec(b); });
+  });
+
+  // Rapor kendi dört sayfası arasında, diğer projeler kendi aralarında gezinir.
+  var digerleri = $$(".proje:not(.rapor) .shot"), grup, simdiki = 0;
   function ac(i) {
-    simdiki = (i + resimler.length) % resimler.length;
-    lbImg.src = resimler[simdiki].src; lbImg.alt = resimler[simdiki].alt;
-    var h = basliklar[simdiki].querySelector('[data-l="' + dil() + '"]');
-    lbAlt.textContent = h ? h.textContent : "";
-    lbSay.textContent = (simdiki + 1) + " / " + resimler.length;
+    simdiki = (i + grup.length) % grup.length;
+    var raporAcik = grup === sayfalar;
+    if (raporAcik) sayfaSec(grup[simdiki]);
+    var btn = raporAcik ? rapor : grup[simdiki];
+    var img = $("img", btn);
+    $(".lb-sahne").classList.toggle("rapor-acik", raporAcik);
+    lbImg.parentElement.classList.toggle("rapor-ekran", raporAcik);
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lbAlt.textContent = baslik(btn);
+    lbSay.textContent = (simdiki + 1) + " / " + grup.length;
   }
   $$(".shot").forEach(function (b) {
     b.addEventListener("click", function () {
-      ac(+b.dataset.i);
+      grup = b === rapor ? sayfalar : digerleri;
+      ac(grup.indexOf(b === rapor ? $(".rapor-menu [aria-pressed=true]") : b));
       if (lb.showModal) lb.showModal(); else lb.setAttribute("open", "");
       d.style.overflow = "hidden";
     });
   });
+
   function kapat() { if (lb.close) lb.close(); else lb.removeAttribute("open"); }
   lb.addEventListener("close", function () { d.style.overflow = ""; });
   $(".lb-x").addEventListener("click", kapat);
